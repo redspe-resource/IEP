@@ -1,0 +1,1398 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第 5 週｜我國高等教育「個別化支持計畫」（ISP）與台美 IEP 比較</title>
+  <link rel="stylesheet" href="assets/slides.css">
+</head>
+<body class="deck-page" data-theme="mod1">
+
+  <header class="deck-topbar">
+    <div class="topbar-left">
+      <a href="index.html" class="btn-home">← 課程總覽</a>
+      <span class="module-tag">模組一｜第 5 週</span>
+      <span class="deck-title-mini">高教 ISP 與台美 IEP 比較・隨堂測驗一（Ch.3.2–3）</span>
+    </div>
+    <div class="topbar-tools">
+      <button type="button" id="btnOverview" class="tool-btn">頁碼總覽 <kbd>G</kbd></button>
+      <button type="button" id="btnTimer" class="tool-btn">計時器 <kbd>T</kbd></button>
+      <button type="button" id="btnNotes" class="tool-btn">補充說明 <kbd>N</kbd></button>
+      <button type="button" id="btnPrint" class="tool-btn">列印講義</button>
+      <button type="button" id="btnFullscreen" class="tool-btn">全螢幕 <kbd>F</kbd></button>
+    </div>
+  </header>
+
+  <div class="deck-progress">
+    <div id="deckProgressBar" class="deck-progress-bar"></div>
+  </div>
+
+  <main class="deck-stage">
+
+    <!-- P.1 封面 -->
+    <section class="slide slide-cover" data-section="課前前導" data-title="第 5 週封面：高教 ISP、台美比較與隨堂測驗一">
+      <div class="cover-top-meta">
+        <span>國立臺東大學 115 學年度第 2 學期｜師資培育中心各教育學程</span>
+        <span class="mod-label">模組一：法規基礎與跨國比較（收尾週）</span>
+      </div>
+      <div class="cover-center">
+        <div class="cover-week">第 5 週｜星期四 18:00–21:00（3 小時）</div>
+        <h1 class="cover-title">我國高等教育「個別化支持計畫」（ISP）<br>與台美 IEP 比較暨隨堂測驗一</h1>
+        <p class="cover-subtitle">
+          剖析我國大專 ISP 與美國大學 504 計畫之異同，系統比較台美現行法規（表 3-5）與我國五大實務議題，
+          並於第三節進行模組一【隨堂測驗一（5%）】與即時解析。
+        </p>
+      </div>
+      <div class="cover-bottom-grid">
+        <div class="cover-info-item">
+          <div class="k">本週教材範圍</div>
+          <div class="v">林素貞（2025）第四版<br>第三章 第 2–3 節（p.85–102）</div>
+        </div>
+        <div class="cover-info-item">
+          <div class="k">本週融入議題</div>
+          <div class="v">法治教育、生涯規劃教育</div>
+        </div>
+        <div class="cover-info-item">
+          <div class="k">階段性評量</div>
+          <div class="v">隨堂測驗一（佔總成績 5%）<br>第 1–3 章法規與比較選擇題</div>
+        </div>
+        <div class="cover-info-item">
+          <div class="k">授課教師</div>
+          <div class="v">石庭亦<br>redlotu@ttct.edu.tw</div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        第 5 週是模組一（法規基礎與跨國比較）的收尾週，前兩節完整走完第三章後半段並做考前總整理，第三節實施 20 分鐘隨堂測驗一與即時對答案檢討。
+      </div>
+    </section>
+
+    <!-- P.2 學習目標與三小時議程 -->
+    <section class="slide" data-section="課前前導" data-title="本週學習目標與三小時議程">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line">
+            <span class="meta-sec">課前前導</span>
+            <span class="meta-flag">隨堂測驗一（5%）</span>
+          </div>
+          <h2 class="slide-title">本週學習目標與三小時進度安排</h2>
+        </div>
+        <span class="page-ref">課本 p.85–102</span>
+      </div>
+      <div class="slide-body">
+        <div class="cols-2">
+          <div class="panel-ruled">
+            <h3>本週核心學習目標</h3>
+            <ol class="plain-list" style="margin-top:8px;">
+              <li>清楚分辨我國 IEP（5 項）與高教 ISP（3 項）之差異，以及我國 ISP 與美國 504 計畫之異同。</li>
+              <li>依據表 3-5 比較台美現行 IEP 法規在法源、適用對象、委員會權責與時限上的主要差別。</li>
+              <li>深度思考我國推行 IEP 的五大實務議題（歷程與時限、家庭狀況、轉銜嫁妝比喻、輔助科技歸屬、本人參與及疑似生適法性）。</li>
+              <li>完成模組一【隨堂測驗一（5%）】，檢核第一至三章法規概念精熟度。</li>
+            </ol>
+          </div>
+          <div class="panel">
+            <h3>今晚三小時時間配置</h3>
+            <table class="styled-table" style="margin-top:8px;">
+              <thead>
+                <tr><th style="width:28%;">節次</th><th>主題與對應頁碼</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>第一節</strong></td><td>圖 3-1、高教 ISP 運作特性、美國高教 504 比較與生涯議題（P.3–12）</td></tr>
+                <tr><td><strong>第二節</strong></td><td>表 3-5 台美法規對照、我國五大實施議題與疑似生適法性省思（P.13–23）</td></tr>
+                <tr><td><strong>第三節</strong></td><td>【隨堂測驗一（5%）】施測（20 分鐘）、10 題即時講評與模組一總結（P.24–32）</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        提醒同學今晚前兩節的內容也會涵蓋在隨堂測驗一中，請專注跟上節奏，尤其注意 ISP 不再列入的兩項內容與台美差異。
+      </div>
+    </section>
+
+    <!-- P.3 課前暖身投票 -->
+    <section class="slide" data-section="課前前導" data-title="課前思考：大專階段的教授須為身障生改寫考卷嗎？">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">課前暖身</span></div>
+          <h2 class="slide-title">課前思考：身障學生升上大學後，支持方式會有什麼改變？</h2>
+        </div>
+        <span class="page-ref">課本 p.85–88</span>
+      </div>
+      <div class="slide-body">
+        <div class="cols-asym">
+          <div class="panel-clean">
+            <h3>現場投票：身障生升讀大學後，學校是否仍比照高中為他訂定「學年與學期教育目標」？</h3>
+            <div class="poll-widget" style="margin-top:10px;">
+              <div class="poll-row">
+                <span class="poll-label">應該要，延續高中作法</span>
+                <div class="poll-bar-wrap"><div class="poll-bar-fill"></div></div>
+                <div class="poll-controls">
+                  <span class="poll-count">0 人 (0%)</span>
+                  <button type="button" class="poll-btn poll-minus">－</button>
+                  <button type="button" class="poll-btn poll-plus">＋</button>
+                </div>
+              </div>
+              <div class="poll-row">
+                <span class="poll-label">不必訂學期目標，改給支持</span>
+                <div class="poll-bar-wrap"><div class="poll-bar-fill"></div></div>
+                <div class="poll-controls">
+                  <span class="poll-count">0 人 (0%)</span>
+                  <button type="button" class="poll-btn poll-minus">－</button>
+                  <button type="button" class="poll-btn poll-plus">＋</button>
+                </div>
+              </div>
+              <div class="poll-row">
+                <span class="poll-label">須視學生自己是否提出申請</span>
+                <div class="poll-bar-wrap"><div class="poll-bar-fill"></div></div>
+                <div class="poll-controls">
+                  <span class="poll-count">0 人 (0%)</span>
+                  <button type="button" class="poll-btn poll-minus">－</button>
+                  <button type="button" class="poll-btn poll-plus">＋</button>
+                </div>
+              </div>
+              <div class="poll-footer">
+                <span class="poll-total">合計：0 人</span>
+                <button type="button" class="btn-subtle poll-reset">歸零</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel survey-widget" data-key="week05">
+            <h3>第 5 週課前小問卷入口</h3>
+            <p style="font-size:0.92rem; color:var(--ink-secondary);">各位現在本身就在大學校園裡，想想看：</p>
+            <ol class="plain-list" style="margin:8px 0; font-size:0.9rem;">
+              <li>你知道臺東大學的「資源教室」在哪裡、主要提供哪些協助嗎？</li>
+              <li>相較於國高中，大學生面對課業調整最需要具備什麼能力？</li>
+            </ol>
+            <div class="survey-link-area"></div>
+            <div class="survey-input-row">
+              <input type="url" class="survey-url-input" placeholder="貼入第 5 週 Google 表單或 Slido 連結">
+              <button type="button" class="btn-subtle survey-save-btn">儲存</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        因為修課學生自己就是大學生，從「大學資源教室」切入會非常有共鳴，也能自然引導大家理解高等教育與國民教育的本質差異。
+      </div>
+    </section>
+
+    <!-- P.4 圖 3-1 我國 IEP 與 ISP 階段劃分 -->
+    <section class="slide" data-section="第一節｜高教 ISP 與 504 比較" data-title="圖 3-1：我國以教育階段劃分之 IEP 與 ISP">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line">
+            <span class="meta-sec">第一節｜第三章第 2 節</span>
+            <span class="meta-flag">教檢考點</span>
+          </div>
+          <h2 class="slide-title">我國「IEP」與「ISP」的階段劃分（圖 3-1）</h2>
+          <p class="slide-lead">不同於美國依年齡分 IFSP／IEP／TP 三式，我國依<strong>教育階段別</strong>劃分為 IEP（2–18 歲）與 ISP（19–22 歲高教）兩式。</p>
+        </div>
+        <span class="page-ref">課本 p.85</span>
+      </div>
+      <div class="slide-body">
+        <div class="spectrum-track">
+          <div class="spectrum-step lre-mid">
+            <div class="sp-tag">2–5 歲</div>
+            <div class="sp-title">幼兒園</div>
+            <div class="sp-desc">個別化教育計畫（<strong>IEP</strong>・5 項）</div>
+          </div>
+          <div class="spectrum-step lre-mid">
+            <div class="sp-tag">6–12 歲（1–6 年級）</div>
+            <div class="sp-title">國民小學</div>
+            <div class="sp-desc">個別化教育計畫（<strong>IEP</strong>・5 項）</div>
+          </div>
+          <div class="spectrum-step lre-mid">
+            <div class="sp-tag">13–15 歲（7–9 年級）</div>
+            <div class="sp-title">國民中學</div>
+            <div class="sp-desc">個別化教育計畫（<strong>IEP</strong>・5 項）</div>
+          </div>
+          <div class="spectrum-step lre-mid">
+            <div class="sp-tag">16–18 歲（10–12 年級）</div>
+            <div class="sp-title">高級中等學校</div>
+            <div class="sp-desc">個別化教育計畫（<strong>IEP</strong>・5 項）</div>
+          </div>
+          <div class="spectrum-step lre-high">
+            <div class="sp-tag">19–22 歲</div>
+            <div class="sp-title">高等教育（大專）</div>
+            <div class="sp-desc">個別化支持計畫（<strong>ISP</strong>・3 項）</div>
+          </div>
+        </div>
+        <div class="note-callout">
+          我國《特殊教育法》服務起始年齡為 <strong>2 歲起</strong>，學前至高中皆採 IEP，升學大專校院後由大專校院資源教室與校內團隊提供 ISP。
+        </div>
+      </div>
+      <div class="slide-notes">
+        這張五階段圖一眼就能看清我國制度的縱貫性，對照美國「高中畢業／滿 21 歲即終止 IDEA」是非常顯著的國情特色。
+      </div>
+    </section>
+
+    <!-- P.5 IEP 與 ISP 兩大差別 -->
+    <section class="slide" data-section="第一節｜高教 ISP 與 504 比較" data-title="我國 IEP（5 項）與 ISP（3 項）的兩大差異">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line">
+            <span class="meta-sec">第一節｜IEP vs. ISP</span>
+            <span class="meta-flag">教檢必考題</span>
+          </div>
+          <h2 class="slide-title">我國 IEP 與 ISP 到底差在哪裡？不再列入的「兩項」</h2>
+        </div>
+        <span class="page-ref">課本 p.86</span>
+      </div>
+      <div class="slide-body">
+        <div class="cols-2">
+          <div class="panel-tint">
+            <h3>共同保留的三項內容（ISP 全數具備）</h3>
+            <ol class="plain-list" style="margin-top:8px;">
+              <li>學生能力現況、家庭狀況及需求評估。</li>
+              <li>學生所需特殊教育、支持服務及策略。</li>
+              <li>學生之轉銜輔導及服務內容。</li>
+            </ol>
+            <p style="font-size:0.88rem; color:var(--ink-secondary); margin-top:10px;">※ 會議程序、邀請本人與法代／照顧者、每學期檢討一次及十年保存年限等皆相同。</p>
+          </div>
+
+          <div class="panel" style="border-left:4px solid var(--err-text);">
+            <h3>高等教育 ISP「不再列入」的兩項內容</h3>
+            <ol class="plain-list" style="margin-top:8px;">
+              <li><strong>「學年與學期教育目標、達成學期教育目標之評量方式、日期及標準」</strong></li>
+              <li><strong>「具情緒與行為問題學生所需之行為功能介入方案及行政支援」</strong></li>
+            </ol>
+            <p style="font-size:0.9rem; color:var(--ink-secondary); margin-top:10px;"><strong>關鍵原因：</strong>大專校院非義務教育且各系課程與教學由大學教授自主，並無全國統一之十二年國教課綱與特教抽離課程，故以支持性課業協助為主。</p>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        「ISP 比 IEP 少了哪兩項？」是教師資格考試的經典高頻單選題！讓同學理解「大學課程自主、非義務教育」的背後理由，就不怕背錯。
+      </div>
+    </section>
+
+    <!-- P.6 高教 ISP 的實務運作與資源教室功能 -->
+    <section class="slide" data-section="第一節｜高教 ISP 與 504 比較" data-title="我國大專校院 ISP 實務運作與資源教室功能">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">第一節｜大專現場運作</span></div>
+          <h2 class="slide-title">大專校院如何落實 ISP？授課教授與資源教室分工</h2>
+          <p class="slide-lead">綜合林月仙、何明珠（2013）、林素貞（2014）、許雅惠（2011）、陳秀芬、張正芬（2013）之實務研究。</p>
+        </div>
+        <span class="page-ref">課本 p.86–87</span>
+      </div>
+      <div class="slide-body">
+        <div class="cols-2">
+          <div class="panel-ruled">
+            <h3>大學授課教授之角色</h3>
+            <ul class="plain-list" style="margin-top:6px;">
+              <li>因大學科系課程由教授自主規劃，高等教育並無量身訂做的特教抽離課程。</li>
+              <li>學習輔導成效高度仰賴授課教授是否願意提供<strong>學習方式與評量方式之合理調整</strong>（如口試、電腦作答、延長考試時間、提供講義電子檔）。</li>
+            </ul>
+          </div>
+          <div class="panel-ruled" style="border-top-color:var(--mod-secondary);">
+            <h3>大專「資源教室」輔導人員之協助</h3>
+            <ul class="plain-list" style="margin-top:6px;">
+              <li>辦理成長與支持活動、提供<strong>學習科技輔具</strong>與手語／聽打翻譯員。</li>
+              <li>協助校園無障礙行動、課業伴讀或同儕筆記協助。</li>
+              <li>轉介非營利組織獎助學金申請、實習職場支持與就業轉銜資訊。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        對比中小學，大學資源教室輔導人員主要是「連結與協調支持資源」，而不是替學生重上一門微積分或心理學。
+      </div>
+    </section>
+
+    <!-- P.7 美國高教為何不提供 IEP？ -->
+    <section class="slide" data-section="第一節｜高教 ISP 與 504 比較" data-title="美國高等教育制度：IDEA 止於高中與大學 504 服務">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line">
+            <span class="meta-sec">第一節｜美國高教比較</span>
+            <span class="meta-flag">教檢考點</span>
+          </div>
+          <h2 class="slide-title">美國身障生升大學後為何不再享有 IEP？</h2>
+        </div>
+        <span class="page-ref">課本 p.86–88</span>
+      </div>
+      <div class="slide-body">
+        <div class="cols-3">
+          <div class="panel">
+            <h3>1. 法源終止於高中</h3>
+            <p style="font-size:0.91rem; color:var(--ink-secondary);">美國 IDEA 僅涵蓋 3–21 歲（學前至高中畢業或延長修業至滿 21 歲），升讀社區學院或四年制大學即終止適用。</p>
+          </div>
+          <div class="panel">
+            <h3>2. 無法實踐 FAPE 核心</h3>
+            <p style="font-size:0.91rem; color:var(--ink-secondary);">大學既非「免費（Free）」公立義務教育，亦不提供量身訂做的「特別設計教學（Appropriate）」。</p>
+          </div>
+          <div class="panel">
+            <h3>3. 入學採一致學科標準</h3>
+            <p style="font-size:0.91rem; color:var(--ink-secondary);">美國大學正式入學並無特教專屬加分或特殊管道，能入學者學科能力與一般生相當，故只需反歧視之合理調整。</p>
+          </div>
+        </div>
+
+        <div class="panel-tint">
+          <h3>美國大學的「身心障礙服務（Disabilities Service）」與主動申請制</h3>
+          <p style="font-size:0.94rem;">美國大專多設有 Disabilities Service 或 Learning Support Service 單位，但採取<strong>學生主動申請制</strong>（Shaw et al., 2011）：學生須自行前往申請資格審查，確認符合 IDEA 或《復健法》身分後，學校才提供「<strong>504 計畫</strong>」之學習與評量調整。</p>
+        </div>
+      </div>
+      <div class="slide-notes">
+        提醒同學留意這句教檢熱門選項：「美國學生升上大學後，學校仍須依 IDEA 繼續為其擬訂法定 IEP」——這是<strong>錯誤</strong>的！大學階段改依《復健法》504 條款。
+      </div>
+    </section>
+
+    <!-- P.8 我國高教 ISP vs. 美國大學 504（遮罩自測） -->
+    <section class="slide" data-section="第一節｜高教 ISP 與 504 比較" data-title="我國高教 ISP 與美國 504 計畫異同比較（遮罩自測）">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line">
+            <span class="meta-sec">第一節｜核心對照</span>
+            <span class="meta-flag">期中問答題重點</span>
+          </div>
+          <h2 class="slide-title">我國大專「ISP」與美國「504 計畫」之異同（遮罩自測）</h2>
+          <p class="slide-lead">課本指出：我國 ISP 的實質內涵其實較接近美國 504 計畫，但在「法律強制程序」上大不相同。</p>
+        </div>
+        <span class="page-ref">課本 p.88</span>
+      </div>
+      <div class="slide-body maskable-table-wrap">
+        <div class="table-toolbar">
+          <span style="font-size:0.86rem; color:var(--ink-muted);">開啟遮罩後點擊格子核對異同點。</span>
+          <div style="display:flex; gap:8px;">
+            <button type="button" class="btn-subtle btn-toggle-mask">開啟遮罩自測</button>
+            <button type="button" class="btn-subtle btn-reveal-all">全部顯示</button>
+          </div>
+        </div>
+        <table class="styled-table">
+          <thead>
+            <tr>
+              <th style="width:18%;">比較項目</th>
+              <th style="width:41%;">我國高等教育「ISP」</th>
+              <th style="width:41%;">美國大學「504 計畫」</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>法源背景</strong></td>
+              <td data-maskable>我國《特殊教育法》§35 與《施行細則》§12。</td>
+              <td data-maskable>美國 1973 年《復健法》第 504 條款（民權反歧視法）。</td>
+            </tr>
+            <tr>
+              <td><strong>實質協助內涵（相同點）</strong></td>
+              <td data-maskable>皆不提供特教教師之「特別設計教學」，主要仰賴學校行政與授課教師提供學習方式、評量調整及輔具支持。</td>
+              <td data-maskable>強調由行政與一般教師提供合理學習與評量調整，排除障礙以保障公平受教機會。</td>
+            </tr>
+            <tr>
+              <td><strong>法律程序強制性（最大相異點）</strong></td>
+              <td data-maskable><strong>具特教法規強制規範</strong>：明定加退選後一月內訂定、三項內容、召開會議、邀請成員、每學期檢討與十年保存。</td>
+              <td data-maskable><strong>未有強制性細節、標準與作業流程</strong>，各大學實施方式不一，且採學生主動提出申請制。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="slide-notes">
+        這個比較正好對應期中模擬試題問答第一題（IEP vs. ISP vs. 美國 504 計畫），請同學務必把「實質內容相似、但程序強制性截然不同」這句關鍵結論記熟。
+      </div>
+    </section>
+
+    <!-- P.9 跨國七種計畫總覽速查 -->
+    <section class="slide" data-section="第一節｜高教 ISP 與 504 比較" data-title="台美全生命階段個別化計畫總覽">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">第一節｜跨國全景</span></div>
+          <h2 class="slide-title">一張表看懂台美各階段個別化支持文件</h2>
+        </div>
+        <span class="page-ref">整合 Ch.2–3</span>
+      </div>
+      <div class="slide-body">
+        <table class="styled-table">
+          <thead>
+            <tr>
+              <th style="width:20%;">生命／教育階段</th>
+              <th style="width:40%;">美國體系</th>
+              <th style="width:40%;">臺灣體系（2023 現行）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>0–2 歲嬰幼兒</strong></td>
+              <td><strong>IFSP</strong>（IDEIA Part C，家庭與發展並重）</td>
+              <td>早期療育社政／衛政系統（特教法自 2 歲起）</td>
+            </tr>
+            <tr>
+              <td><strong>幼兒園（學前）</strong></td>
+              <td><strong>IEP</strong>（3–5 歲可視州規定彈性採 IFSP）</td>
+              <td><strong>IEP</strong>（2023 修法首度於母法明定幼兒園準用）</td>
+            </tr>
+            <tr>
+              <td><strong>國小～高中</strong></td>
+              <td><strong>IEP</strong>（IDEIA Part B；14/16 歲起併入 <strong>TP</strong>）<br>非特教但需調整者：<strong>504 計畫</strong></td>
+              <td>身障生：<strong>IEP</strong>（5 項，第 5 項含轉銜）<br>資優生：<strong>個別輔導計畫</strong>（3 項；雙重特需併入 IEP）</td>
+            </tr>
+            <tr>
+              <td><strong>大專／高等教育</strong></td>
+              <td>不再提供法定 IEP；主動申請 <strong>504 計畫</strong></td>
+              <td><strong>ISP</strong>（3 項，加退選後一月內訂定，每學期檢討）</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="slide-notes">
+        這張對照表幾乎能秒殺所有「階段 vs. 計畫名稱」的教檢單選題。
+      </div>
+    </section>
+
+    <!-- P.10 教育議題融入：生涯規劃與自我倡議 -->
+    <section class="slide" data-section="第一節｜高教 ISP 與 504 比較" data-title="教育議題融入：從高中 IEP 到大學 ISP 的生涯銜接">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line">
+            <span class="meta-sec">第一節｜議題融入討論</span>
+            <span class="meta-issue">生涯規劃教育</span>
+            <span class="meta-issue">法治教育</span>
+          </div>
+          <h2 class="slide-title">從「有人幫你寫目標」到「自己主動求助」：跨階段生涯轉銜</h2>
+        </div>
+        <span class="page-ref">教學大綱 五（四）</span>
+      </div>
+      <div class="slide-body">
+        <div class="cols-2">
+          <div class="panel">
+            <h3>升上大專後的現實落差</h3>
+            <p style="font-size:0.93rem; color:var(--ink-secondary);">
+              國高中階段有特教個管老師主動追蹤進度、訂定每週目標；一旦進入大學，不僅沒有學期目標與密集抽離，還需要學生自己理解障礙特質、向教授溝通需要的評量調整（例如報讀、口試、坐前排）。
+            </p>
+          </div>
+          <div class="panel-tint">
+            <h3>給中小學與高中教師的啟示</h3>
+            <p style="font-size:0.93rem;">
+              不要等到高三畢業才放手！在國中與高中階段的 IEP 會議及課堂中，就應該有計畫地練習「<strong>自我了解、自我倡議（self-advocacy）與主動運用輔具</strong>」，這正是銜接高教 ISP 或職場支持最關鍵的能力。
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        對高中、國中甚至國小師資生來說，理解大專 ISP 的運作模式，反過來能幫助我們更清楚「在中小學要替孩子培養哪些帶得走的能力」。
+      </div>
+    </section>
+
+    <!-- P.11 第一節快速檢核 -->
+    <section class="slide" data-section="第一節｜高教 ISP 與 504 比較" data-title="第一節即時檢核：兩則高教 ISP 迷思澄清">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">第一節｜小結與澄清</span></div>
+          <h2 class="slide-title">第一節快問快答：關於高教 ISP 的兩個常見誤解</h2>
+        </div>
+        <span class="page-ref">對應 p.85–88</span>
+      </div>
+      <div class="slide-body">
+        <div class="reveal-box">
+          <button type="button" class="reveal-trigger" data-closed-text="點擊展開說明" data-open-text="收合">
+            <span>迷思 1：「大專校院訂定 ISP 時，因為學生已經成年，依法不需要邀請家長或行政人員參與？」</span>
+            <span class="pill-hint">點擊展開說明</span>
+          </button>
+          <div class="reveal-content">
+            <strong>錯誤！</strong>依 2023 年《特教法》第 35 條，訂定 ISP 時應邀請「相關教學人員、<strong>行政人員</strong>、身心障礙學生本人、學生之<strong>法定代理人或實際照顧者</strong>」參與。
+          </div>
+        </div>
+
+        <div class="reveal-box">
+          <button type="button" class="reveal-trigger" data-closed-text="點擊展開說明" data-open-text="收合">
+            <span>迷思 2：「我國高教 ISP 與美國 504 計畫一模一樣，都沒有法定訂定期限？」</span>
+            <span class="pill-hint">點擊展開說明</span>
+          </button>
+          <div class="reveal-content">
+            <strong>錯誤！</strong>雖然兩者實質協助皆偏重學習調整與支持服務，但美國 504 無強制細節流程；我國 ISP 則受《特教法》強制規範，至遲須於<strong>完成課程加退選後一個月內</strong>訂定，並每學期至少檢討一次。
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        確認同學掌握高教 ISP 與美國 504 的關鍵分際後，進入第二節：表 3-5 台美法規總比較與我國五大實施議題。
+      </div>
+    </section>
+
+    <!-- P.12 表 3-5 台美現行法規比較（一） -->
+    <section class="slide" data-section="第二節｜台美比較與五大議題" data-title="表 3-5（一）：美國 2004 與臺灣 2023 現行法規比較">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line">
+            <span class="meta-sec">第二節｜第三章第 3 節</span>
+            <span class="meta-flag">教檢比較重點</span>
+          </div>
+          <h2 class="slide-title">台美現行 IEP 法規比較（一）：法源、對象與條文分量</h2>
+        </div>
+        <span class="page-ref">課本 p.89–90</span>
+      </div>
+      <div class="slide-body">
+        <table class="styled-table">
+          <thead>
+            <tr>
+              <th style="width:16%;">比較向度</th>
+              <th style="width:42%;">美國（2004 IDEIA）</th>
+              <th style="width:42%;">臺灣（2023 特教法及相關子法）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>法規來源</strong></td>
+              <td>全部集中規範於單一聯邦法案《身心障礙者教育促進法（IDEIA）》。</td>
+              <td>分散於《特教法》、《施行細則》及四項子辦法（支持服務及專業團隊、轉銜辦法、課程教材教法評量辦法、學生及幼兒支持服務辦法）。</td>
+            </tr>
+            <tr>
+              <td><strong>適用對象劃分</strong></td>
+              <td>採<strong>年齡別</strong>：0–2 歲 IFSP；3–21 歲 IEP（14–16 歲內含轉銜）；不含高教與資優。</td>
+              <td>採<strong>教育階段別＋身障／資優類別</strong>三種：學前至高中 IEP、高教 ISP、資優個別輔導計畫。</td>
+            </tr>
+            <tr>
+              <td><strong>條文分量與內容</strong></td>
+              <td>共 6 條及各條詳盡小節（含委員會任務、實施條件、評估修訂、轉銜替代、監獄例外等）。</td>
+              <td>母法與細則共 7 條（定義人員、內容項目、期程與十年保存，較簡要原則化）。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="slide-notes">
+        引導同學看見法制結構差異：美國是「單一專法寫得非常細（含監獄例外與替代程序）」，臺灣則是「母法細則提原則，細節交由各子辦法補充」。
+      </div>
+    </section>
+
+    <!-- P.13 表 3-5 台美現行法規比較（二）：遮罩自測 -->
+    <section class="slide" data-section="第二節｜台美比較與五大議題" data-title="表 3-5（二）：委員會、時限、文件與轉銜比較（遮罩自測）">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line">
+            <span class="meta-sec">第二節｜表 3-5 精讀</span>
+            <span class="meta-flag">教檢考點</span>
+          </div>
+          <h2 class="slide-title">台美現行 IEP 法規比較（二）：委員會、時限與轉銜</h2>
+        </div>
+        <span class="page-ref">課本 p.90–91</span>
+      </div>
+      <div class="slide-body maskable-table-wrap">
+        <div class="table-toolbar">
+          <span style="font-size:0.86rem; color:var(--ink-muted);">開啟遮罩檢視台美在會議成員、時限與轉銜上的核心差異。</span>
+          <div style="display:flex; gap:8px;">
+            <button type="button" class="btn-subtle btn-toggle-mask">開啟遮罩自測</button>
+            <button type="button" class="btn-subtle btn-reveal-all">全部顯示</button>
+          </div>
+        </div>
+        <table class="styled-table">
+          <thead>
+            <tr>
+              <th style="width:16%;">比較向度</th>
+              <th style="width:42%;">美國（2004 IDEIA）</th>
+              <th style="width:42%;">臺灣（2023 現行）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>委員會權責</strong></td>
+              <td data-maskable>明確列出 7 類成員（含<strong>地方教育主管代表</strong>）並詳列擬訂、修訂與評估程序。</td>
+              <td data-maskable>列舉參與人員類別，但<strong>未明定委員會地位、實施程序與地方行政代表</strong>。</td>
+            </tr>
+            <tr>
+              <td><strong>時限規定</strong></td>
+              <td data-maskable>鑑定後 <strong>30 天內</strong>開初會（與學期無關）；至少<strong>一年</strong>評估一次（實驗 3 年）。</td>
+              <td data-maskable>舊生開學前、轉學生一月內、新生開學前初步＋開學後一月修正；<strong>每學期</strong>至少檢討一次。</td>
+            </tr>
+            <tr>
+              <td><strong>文件與普通課程</strong></td>
+              <td data-maskable>明確要求敘明障礙對參與普通課程之影響、<strong>無法參與普通課程之理由</strong>與學力評量。</td>
+              <td data-maskable>法定五項內容（未特別規範現況細項寫法，無獨立「無法參與普通課程理由」專條）。</td>
+            </tr>
+            <tr>
+              <td><strong>轉銜服務</strong></td>
+              <td data-maskable>聚焦 <strong>14 或 16 歲以後</strong>，為高中畢業後升學、就業、職訓與成人獨立生活預備。</td>
+              <td data-maskable>涵蓋<strong>學前（幼兒園大班）至大專</strong>各跨教育階段之銜接與支持服務。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="slide-notes">
+        這張比較表直接銜接後面作者提出的五大深度分析議題（p.92–101）。
+      </div>
+    </section>
+
+    <!-- P.14 議題一：實施歷程三問題 -->
+    <section class="slide" data-section="第二節｜台美比較與五大議題" data-title="我國實施議題（一）：團隊統籌、地方代表與新生期程">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">第二節｜五大議題分析（1/5）</span></div>
+          <h2 class="slide-title">議題一：IEP 實施歷程的三個現場痛點</h2>
+        </div>
+        <span class="page-ref">課本 p.92–93</span>
+      </div>
+      <div class="slide-body">
+        <div class="cols-3">
+          <div class="panel-ruled">
+            <h3>1. 團隊地位與統籌不明</h3>
+            <p style="font-size:0.91rem; color:var(--ink-secondary);">我國未明定 IEP 委員會的法定地位與權責分工，易衍生「由誰統籌？」與「如何跨專業合作？」兩難，甚至退化成老師各自填表、缺乏面對面共識。</p>
+          </div>
+          <div class="panel-ruled">
+            <h3>2. 缺少地方教育行政代表</h3>
+            <p style="font-size:0.91rem; color:var(--ink-secondary);">美國必有學區行政代表調配經費與輔具；我國未將縣市特教資源中心人員納入，使 IEP 侷限於校內運作，跨校協調、交通車或輔具申請較難即時整合。</p>
+          </div>
+          <div class="panel-ruled">
+            <h3>3. 新生與學期中鑑定之期程疑義</h3>
+            <p style="font-size:0.91rem; color:var(--ink-secondary);">學年自 8 月 1 日起算但新生尚未入學，「開學前訂初步計畫」宜釐清為「開學正式上課前」；另「學期中」才通過鑑定之學生亦缺乏對應期程條文。</p>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        引導同學思考：如果未來你當了特教組長或普通班導師，要怎麼用校內機制補強法條沒有寫細的團隊分工與期程？
+      </div>
+    </section>
+
+    <!-- P.15 議題二：項目內容適用性（家庭狀況） -->
+    <section class="slide" data-section="第二節｜台美比較與五大議題" data-title="我國實施議題（二）：家庭狀況應否每學期重複記載？">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">第二節｜五大議題分析（2/5）</span></div>
+          <h2 class="slide-title">議題二：項目內容適用性——「固定資料」與「變動資料」之辨</h2>
+        </div>
+        <span class="page-ref">課本 p.93–94</span>
+      </div>
+      <div class="slide-body">
+        <div class="cols-2">
+          <div class="panel">
+            <h3>作者對「家庭狀況」欄位的實務觀察</h3>
+            <p style="font-size:0.94rem; color:var(--ink-secondary);">
+              IEP 是一學年或一學期擬訂一次的教育計畫，主體應聚焦於<strong>每學期會變動的學習表現與目標</strong>，才能看出進步與檢核成效。
+              然而「家庭狀況」與「障礙類別」多屬長期固定基本資料，本就存於學生基本資料檔內，重複複製貼上進每一學期 IEP，容易增加無謂文書。
+            </p>
+          </div>
+          <div class="panel-tint">
+            <h3>建議改進思維</h3>
+            <p style="font-size:0.94rem;">
+              團隊設計前固然必須檢視並考量家庭狀況，但在書面呈現上，可比照項目四「行為功能介入方案」，改採<strong>「有必要或有重大變動時再列入說明」</strong>之彈性作法，讓每學期 IEP 更精準聚焦於當學期教學與服務。
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        這也再次呼應第一章「專賣店 vs. 大賣場」的精神——每學期 IEP 應該呈現「這學期的新進展與新調整」，而不是每學期重印一次靜態身家調查。
+      </div>
+    </section>
+
+    <!-- P.16 議題三：轉銜輔導與「婚禮 vs. 嫁妝」比喻 -->
+    <section class="slide" data-section="第二節｜台美比較與五大議題" data-title="我國實施議題（三）：轉銜辦法與「婚禮 vs. 嫁妝」比喻">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line">
+            <span class="meta-sec">第二節｜五大議題分析（3/5）</span>
+            <span class="meta-issue">生涯規劃教育</span>
+          </div>
+          <h2 class="slide-title">議題三：轉銜輔導——不只辦一場隆重的「婚禮」，更要備妥「嫁妝」</h2>
+        </div>
+        <span class="page-ref">課本 p.94–96</span>
+      </div>
+      <div class="slide-body">
+        <div class="panel">
+          <h3>2023《各教育階段身心障礙學生與幼兒轉銜輔導及服務辦法》核心條文</h3>
+          <ul class="plain-list" style="margin-top:6px; font-size:0.92rem;">
+            <li><strong>第 2 條：</strong>應評估能力與需求訂定「生涯轉銜計畫」（含轉銜原因、各階段專業服務資料、輔導重點、轉銜服務內容、受理單位等），並協調社政、勞工、衛生機關；高中以上含生涯試探、定向、職場支持、訓練與職業教育。</li>
+            <li><strong>第 3 條：</strong>高中以下及幼兒園應將生涯轉銜計畫納入 <strong>IEP</strong>，專科以上納入 <strong>ISP</strong>（目標：獨立生活、社會適應與參與、升學或就業）。</li>
+            <li><strong>第 6 條：</strong>跨入國小、國中階段，原安置場所或就讀學校應於<strong>安置前一個月</strong>召開轉銜會議。</li>
+          </ul>
+        </div>
+
+        <blockquote class="quote-block">
+          「現階段我國轉銜的實施，比較像學生每次轉換教育階段就舉行一場慎重歡樂的『婚禮』——轉銜會議。隆重的婚禮固然重要，但更期待學校重視學生在學期間的各項能力訓練，如同新娘婚前準備的一箱箱『嫁妝』——預備各項能力與做好心理調適。」
+          <footer>—— 林素貞（2025），頁 96</footer>
+        </blockquote>
+      </div>
+      <div class="slide-notes">
+        「婚禮（轉銜會議）vs. 嫁妝（在學期間持續的能力訓練與心理調適）」是課本極具啟發性的比喻，也非常適合用在問答題作答！
+      </div>
+    </section>
+
+    <!-- P.17 各教育階段轉銜差異 -->
+    <section class="slide" data-section="第二節｜台美比較與五大議題" data-title="不同教育階段之轉銜重點差異">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">第二節｜轉銜階段聚焦</span></div>
+          <h2 class="slide-title">幼兒園、國小、國中到高中：各階段轉銜重點有何不同？</h2>
+        </div>
+        <span class="page-ref">課本 p.95–96</span>
+      </div>
+      <div class="slide-body">
+        <div class="cols-3">
+          <div class="panel-ruled">
+            <h3>幼兒園大班 → 國小 → 國中</h3>
+            <p style="font-size:0.92rem; color:var(--ink-secondary);">屬<strong>直線升學發展</strong>（無分流選擇），轉銜重點在於讓下一階段學校提早掌握學生特質、輔具、醫療與學習支持需求，減少入學適應落差。</p>
+          </div>
+          <div class="panel-ruled" style="border-top-color:var(--mod-secondary);">
+            <h3>國中階段（關鍵分流點）</h3>
+            <p style="font-size:0.92rem; color:var(--ink-secondary);">國中畢業面臨<strong>一般高中 vs. 技術型高中（及多元科別）</strong>分流選擇，IEP 轉銜應提前引導「<strong>生涯覺知與生涯探索</strong>」，協助適性選校選科。</p>
+          </div>
+          <div class="panel-ruled" style="border-top-color:var(--mod-accent);">
+            <h3>高中職階段（銜接成人社會）</h3>
+            <p style="font-size:0.92rem; color:var(--ink-secondary);">除了升學大專校院，還涵蓋<strong>就業、職業訓練與成人獨立生活技能</strong>，須將轉銜目標實質融入普通課程與特需領域課程中訓練。</p>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        同時可對照美國「14–16 歲才啟動轉銜」與我國「從幼兒園大班就納入跨階段轉銜」的啟動時間差異。
+      </div>
+    </section>
+
+    <!-- P.18 議題四：輔助科技設備與服務（美國定義） -->
+    <section class="slide" data-section="第二節｜台美比較與五大議題" data-title="我國實施議題（四）：輔助科技設備與服務的法規定義">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">第二節｜五大議題分析（4/5）</span></div>
+          <h2 class="slide-title">議題四：輔助科技與服務——設備與服務缺一不可</h2>
+          <p class="slide-lead">輔助科技（Assistive Technology）最早可溯及 1874 年擴音型助聽器，1988 年首度入美國聯邦法，2004 IDEIA 明分為「設備」與「服務」兩層面。</p>
+        </div>
+        <span class="page-ref">課本 p.97–98</span>
+      </div>
+      <div class="slide-body">
+        <div class="cols-2">
+          <div class="panel">
+            <h3>輔助性科技設備（20 U.S.C. 1401(1)）</h3>
+            <p style="font-size:0.92rem; color:var(--ink-secondary);">任何市售、改裝或量身訂做之器具或產品系統（如點字機、溝通圖卡、有聲書、語音輸入、電動輪椅、iPad、拼字檢查軟體），用以增加、維持或增進實務技能；<strong>但不包含經手術植入之醫療設備及其更替</strong>。</p>
+          </div>
+          <div class="panel-tint">
+            <h3>輔助性科技服務（34 C.F.R. 300.6）六大內涵</h3>
+            <ol class="plain-list" style="margin-top:4px; font-size:0.89rem;">
+              <li>於自然環境中進行功能性需求評量。</li>
+              <li>購買、租借或協助取得設備。</li>
+              <li>選擇、設計、改裝、維護、修理或更換設備。</li>
+              <li>整合運用於既有教育、治療與復健方案中。</li>
+              <li>提供學生本人及家庭使用訓練與技術支援。</li>
+              <li>提供教師、專業人員或雇主等重要他人技術訓練。</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        很多學校只會「買一台平板或溝通用具（設備）」，卻忽略「教孩子、家長與普通班老師怎麼在日常課堂使用與維護（服務）」，這正是買了輔具卻放進櫃子生灰塵的主因。
+      </div>
+    </section>
+
+    <!-- P.19 我國 2024 支持服務辦法與 IEP 歸屬欄位 -->
+    <section class="slide" data-section="第二節｜台美比較與五大議題" data-title="我國 2024《支持服務辦法》：輔助科技應載明於 IEP 哪一項？">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line">
+            <span class="meta-sec">第二節｜我國輔具法源與歸屬</span>
+            <span class="meta-flag">教檢與實作考點</span>
+          </div>
+          <h2 class="slide-title">我國輔具法源（2024）與在 IEP 中的歸屬欄位</h2>
+        </div>
+        <span class="page-ref">課本 p.98–99</span>
+      </div>
+      <div class="slide-body">
+        <div class="panel">
+          <h3>2024《特殊教育學生及幼兒支持服務辦法》第 8 條與第 19 條</h3>
+          <ul class="plain-list" style="margin-top:6px; font-size:0.93rem;">
+            <li><strong>第 8 條（教育及運動輔具服務）：</strong>依教育需求提供可改善學習能力之<strong>教育輔具</strong>（視覺、聽覺、行動移位與擺位、閱讀與書寫、溝通、電腦及其他輔具），以及參與體育課程所需之<strong>運動輔具與設施調整</strong>。</li>
+            <li><strong>第 19 條（載明於計畫）：</strong>學校（園）提供之各項支持服務，應於 <strong>IEP、個別輔導計畫或 ISP</strong> 中明確載明。</li>
+          </ul>
+        </div>
+
+        <div class="panel-tint" style="border-left:5px solid var(--mod-primary);">
+          <h3>實務歸屬結論：寫在法定五項的哪一欄？</h3>
+          <p style="font-size:0.95rem;">
+            身心障礙學生所需之輔助科技設備與服務（含訓練與維護），應具體記載於法定<strong>項目二「學生所需特殊教育、相關服務及支持策略」</strong>中之「<strong>學生所需支持策略（二-3）</strong>」！
+          </p>
+        </div>
+      </div>
+      <div class="slide-notes">
+        特別提醒同學 2024 新修辦法把「運動輔具服務」也明文納入第 8 條，對體育科或國小普通班老師而言非常實用。
+      </div>
+    </section>
+
+    <!-- P.20 議題五：學生本人參與與自我決策研究 -->
+    <section class="slide" data-section="第二節｜台美比較與五大議題" data-title="我國實施議題（五）：學生本人參與 IEP 會議與自我決策">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">第二節｜五大議題分析（5/5）</span></div>
+          <h2 class="slide-title">議題五：學生本人參與 IEP 會議的理想與實務挑戰</h2>
+        </div>
+        <span class="page-ref">課本 p.99–100</span>
+      </div>
+      <div class="slide-body">
+        <div class="cols-2">
+          <div class="panel-tint">
+            <h3>學理理想：自我決策（Self-Determination）</h3>
+            <p style="font-size:0.92rem;">Serna（2022）與 Wehmeyer、趙本強（2020）指出，自我決策是決定自己人生並付諸行動的能力，包含四項關鍵要素：</p>
+            <ol class="plain-list" style="margin-top:6px; font-size:0.92rem;">
+              <li>自主行動</li>
+              <li>自我管理行為</li>
+              <li>自我賦權</li>
+              <li>執行自我實現的能力</li>
+            </ol>
+          </div>
+
+          <div class="panel">
+            <h3>實務研究與我國 2023 條文之省思</h3>
+            <ul class="plain-list" style="margin-top:6px; font-size:0.91rem;">
+              <li><strong>國外實證警訊：</strong>Kuhn 等（2019）、Hawbaker（2007）、Mason 等（2002）發現，多數學生雖出席會議，卻因缺乏<strong>會前培訓與支持</strong>，實際自我倡議成效有限。</li>
+              <li><strong>無年齡區分的挑戰：</strong>美國多鼓勵 14–16 歲以上參與；我國 2023 修法從<strong>幼兒園到大學一律要求邀請本人</strong>——學前幼兒或重度多重障礙學生如何實質參與，避免淪為「形式出席或全權代理」，有待配套培訓與中央指引落實。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        引導學生體會大學課堂的批判性閱讀精神：支持 CRPD 理念的同時，也要看到現場需要「會前準備與支持鷹架」，而不是把小小孩拉進會議室枯坐一小時。
+      </div>
+    </section>
+
+    <!-- P.21 壓軸適法性反思：疑似身障生要寫 IEP 嗎？ -->
+    <section class="slide" data-section="第二節｜台美比較與五大議題" data-title="適法性思辨：疑似身心障礙學生到底要不要寫 IEP？">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line">
+            <span class="meta-sec">第二節｜第三章壓軸思辨</span>
+            <span class="meta-flag">現場常見迷思</span>
+          </div>
+          <h2 class="slide-title">現場大哉問：「疑似身心障礙學生」要不要擬訂 IEP？</h2>
+        </div>
+        <span class="page-ref">課本 p.100–101</span>
+      </div>
+      <div class="slide-body">
+        <div class="panel">
+          <p style="font-size:0.96rem;">
+            許多第一線教師面臨行政端期待學校先對「疑似」身心障礙學生提供補救與特教服務，進而疑惑：<strong>還沒通過鑑輔會正式鑑定的「疑似生」，需不需要幫他寫 IEP？</strong>
+          </p>
+        </div>
+
+        <div class="reveal-box">
+          <button type="button" class="reveal-trigger" data-closed-text="點擊展開課本適法性解答" data-open-text="收合解答">
+            <span>請依「依法行事」原則先作答，再展開課本觀點核對</span>
+            <span class="pill-hint">點擊展開課本適法性解答</span>
+          </button>
+          <div class="reveal-content">
+            <p><strong>依法不需要為「疑似身心障礙學生」擬訂法定 IEP！</strong></p>
+            <ul class="plain-list" style="margin-top:6px;">
+              <li>只有通過《特殊教育法》法定鑑定標準之身心障礙學生，始適用《特教法》之法定權益與 IEP。</li>
+              <li>疑似學生尚未取得法定資格，學校可提供普通教育補救或差異化教學支持，但依法不須為其擬訂 IEP。</li>
+              <li><strong>作者提醒：</strong>校園裡同時出現「不需要特教服務卻有 IEP 的身障生」與「未通過鑑定卻寫了 IEP 的疑似生」，兩者都是值得正視的適法性亂象！</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        這題能幫未來的特教老師與普通班老師建立清晰的法律邊界：關懷與補救可以提前做（如同美國 K–3 RTI），但法定文書 IEP 必須嚴守《特殊教育法》的法定資格門檻。
+      </div>
+    </section>
+
+    <!-- P.22 模組一（Ch.1–3）考前總整理 -->
+    <section class="slide" data-section="第二節｜台美比較與五大議題" data-title="考前 5 分鐘速覽：模組一（第 1–3 章）高頻考點總清單">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line">
+            <span class="meta-sec">考前總複習</span>
+            <span class="meta-flag">隨堂測驗一範圍</span>
+          </div>
+          <h2 class="slide-title">隨堂測驗一考前速覽：第 1–3 章高頻考點</h2>
+        </div>
+        <span class="page-ref">Ch.1–3 統整</span>
+      </div>
+      <div class="slide-body">
+        <div class="cols-3">
+          <div class="panel-ruled">
+            <h3>第一章（p.1–18）</h3>
+            <ul class="plain-list" style="font-size:0.89rem; margin-top:4px;">
+              <li>圖 1-1：前 5 步鑑輔會、後 3 步學校（領航員＋督察者）。</li>
+              <li>表 1-1：IEP（菜單、單一、法定三領域、週～月）vs. 教案（食譜、群體、分鐘）。</li>
+              <li>破除百分比與連續三次迷思 → CBM 兩句式。</li>
+            </ul>
+          </div>
+          <div class="panel-ruled">
+            <h3>第二章（p.19–64）</h3>
+            <ul class="plain-list" style="font-size:0.89rem; margin-top:4px;">
+              <li>IDEIA（13 類＋影響學習＋聯邦費＋MFE 三年重評）vs. 504（反歧視＋普通調整不改內容）。</li>
+              <li>1975 EHA → 1986 IFSP（6 月檢視）→ 1990 IDEA（自閉／TBI／轉銜）→ 1997 融合普師 → 2004 IDEIA（RTI／外科植入非輔具／妥瑞 OHI）。</li>
+              <li>Rowley 案「適當≠最好」；5W；IFSP 45 天；治療師免定目標交書面報告。</li>
+            </ul>
+          </div>
+          <div class="panel-ruled">
+            <h3>第三章（p.65–102）</h3>
+            <ul class="plain-list" style="font-size:0.89rem; margin-top:4px;">
+              <li>1997 創生 → 2012 五項 → 2023 幼兒園 IEP、本人＋法代／照顧者、新生開學前初步＋一月修正、雙重特需併入、十年保存。</li>
+              <li>ISP（3 項，少目標與行為介入，加退選後一月內）vs. 美國 504。</li>
+              <li>表 3-4 評量日期初稿空白；鑑定辦法 §25 跨階段重評附 IEP；疑似生依法不需 IEP。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        花 3 至 5 分鐘帶領全班快速掃過這三欄後，即請同學收起教材與手機，翻至下一頁正式開始【隨堂測驗一（5%）】！
+      </div>
+    </section>
+
+    <!-- P.23 緩衝過場（準備測驗） -->
+    <section class="slide" data-section="第三節｜隨堂測驗一" data-title="【隨堂測驗一（5%）】考場規範與 20 分鐘倒數計時">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line">
+            <span class="meta-sec">第三節｜階段性評量</span>
+            <span class="meta-flag">佔總成績 5%</span>
+          </div>
+          <h2 class="slide-title">隨堂測驗一：法規與比較選擇題（施測計時）</h2>
+        </div>
+        <span class="page-ref">Ch.1–3 測驗</span>
+      </div>
+      <div class="slide-body">
+        <div class="cols-asym">
+          <div class="panel">
+            <h3>施測說明與考場規範</h3>
+            <ul class="plain-list" style="margin-top:8px; font-size:0.95rem;">
+              <li><strong>測驗範圍：</strong>林素貞（2025）第一至三章（p.1–102）。</li>
+              <li><strong>題型與配分：</strong>單選題共 <strong>10 題</strong>，每題 10 分，滿分 100 分（折算學期總成績 5%）。</li>
+              <li><strong>作答時間：</strong><strong>20 分鐘</strong>（正式隨堂測驗採紙本或課堂指定表單獨立施測，請關閉課本、筆記與網頁獨立作答）。</li>
+              <li><strong>課後複習：</strong>後續頁面（P.24–27）為公開之<strong>10 題考前／課後模擬練習題（不與正式測驗卷重複）</strong>，可供自學演練。</li>
+            </ul>
+          </div>
+
+          <div class="inline-timer" data-seconds="1200">
+            <div style="font-size:0.92rem; opacity:0.88;">隨堂測驗一 倒數計時</div>
+            <div class="timer-display">20:00</div>
+            <div class="timer-btn-row">
+              <button type="button" class="btn-timer-ghost it-preset" data-seconds="900">15 分鐘</button>
+              <button type="button" class="btn-timer-ghost it-preset" data-seconds="1200">20 分鐘</button>
+              <button type="button" class="btn-timer-ghost it-preset" data-seconds="1500">25 分鐘</button>
+            </div>
+            <div class="timer-btn-row" style="margin-top:4px;">
+              <button type="button" class="btn-timer-solid it-start">開始計時</button>
+              <button type="button" class="btn-timer-ghost it-reset">重設</button>
+            </div>
+            <div style="font-size:0.78rem; opacity:0.72;">時間終了將發出柔和三聲鐘響</div>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        施測期間請停留在 P.23 計時畫面，切勿提前翻至 P.24–27（該四頁為收卷後講評及學生課後自學互動卷）。
+      </div>
+    </section>
+
+    <!-- P.24 模組一模擬練習題（1-3 題） -->
+    <section class="slide" data-section="第三節｜模擬練習與總結" data-title="模組一模擬練習題（第 1–3 題）">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line">
+            <span class="meta-sec">第三節｜考前／課後模擬練習</span>
+            <span class="meta-flag">模擬練習（1–3 題・不與正式卷重複）</span>
+          </div>
+          <h2 class="slide-title">模組一法規模擬練習（第 1–3 題）</h2>
+        </div>
+        <span class="page-ref">模擬題 1–3 / 10</span>
+      </div>
+      <div class="slide-body">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <span class="quiz-score" style="font-weight:700; color:var(--mod-primary);">作答進度：0 / 3 題</span>
+          <button type="button" class="btn-subtle quiz-reset">重置本頁</button>
+        </div>
+        <div class="quiz-list">
+          <div class="quiz-item" data-answer="B">
+            <div class="quiz-q">1. 關於美國公立學校中「身心障礙學生」與「特殊教育學生」的區別，下列敘述何者正確？</div>
+            <div class="quiz-options">
+              <button type="button" class="quiz-opt" data-opt="A">(A) 只要符合 1973《復健法》504 條款，即須由特教老師擬訂法定 IEP</button>
+              <button type="button" class="quiz-opt" data-opt="B">(B) 特殊教育學生須符合 IDEIA 鑑定標準，且障礙影響教育表現而需特別設計教學</button>
+              <button type="button" class="quiz-opt" data-opt="C">(C) 504 計畫與 IEP 同樣由聯邦政府編列額外特教專款補助</button>
+              <button type="button" class="quiz-opt" data-opt="D">(D) 504 計畫主要用來降低學習內容難度與學科及格標準</button>
+            </div>
+            <div class="quiz-feedback"><strong>解析（答案 B，p.22–30）：</strong>504 屬反歧視民權法，無聯邦特教專款且不改 what to learn；IDEIA 始提供特別設計教學與 IEP。</div>
+          </div>
+
+          <div class="quiz-item" data-answer="D">
+            <div class="quiz-q">2. 關於美國各階段支持文件的適用與規定，下列配對何者<strong>錯誤</strong>？</div>
+            <div class="quiz-options">
+              <button type="button" class="quiz-opt" data-opt="A">(A) IFSP：0–2 歲嬰幼兒與家庭，至少每 6 個月檢視一次</button>
+              <button type="button" class="quiz-opt" data-opt="B">(B) IEP：3–21 歲（學前至高中），鑑定後 30 天內召開初次會議</button>
+              <button type="button" class="quiz-opt" data-opt="C">(C) 轉銜計畫（TP）：14–16 歲以上納入，為中學畢業後成人生活預備</button>
+              <button type="button" class="quiz-opt" data-opt="D">(D) 美國身障生升讀大學後，學校仍須依 IDEIA 繼續擬訂法定 IEP</button>
+            </div>
+            <div class="quiz-feedback"><strong>解析（答案 D，p.86–88）：</strong>IDEIA 終止於高中（最長延至 21 歲），美國大專校院改由學生主動申請 504 計畫之合理調整。</div>
+          </div>
+
+          <div class="quiz-item" data-answer="C">
+            <div class="quiz-q">3. 依據美國 1990《身心障礙者教育法（IDEA）》與 2004《IDEIA》修訂內容，下列何者正確？</div>
+            <div class="quiz-options">
+              <button type="button" class="quiz-opt" data-opt="A">(A) 外科手術植入之醫療設備（如人工電子耳）屬於法定輔助性科技設備</button>
+              <button type="button" class="quiz-opt" data-opt="B">(B) 妥瑞氏症歸屬於「特定學習障礙」類別</button>
+              <button type="button" class="quiz-opt" data-opt="C">(C) 1990 年新增自閉症與創傷性腦傷類別；2004 年納入 RTI 多元鑑定並將手語翻譯員與校護列入相關服務</button>
+              <button type="button" class="quiz-opt" data-opt="D">(D) 相關專業人員必須親自出席每次 IEP 會議並獨力擬訂全學年學科目標</button>
+            </div>
+            <div class="quiz-feedback"><strong>解析（答案 C，p.34, 44–45, 56）：</strong>外科植入設備非屬輔助科技設備；妥瑞氏症歸屬 OHI；相關專業人員非強制出席且免擬訂教育目標，但須交書面報告。</div>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        逐題點選揭曉正確答案，並快速確認同學在美國法規細節上有無殘留盲點。
+      </div>
+    </section>
+
+    <!-- P.25 模組一模擬練習題（4-6 題） -->
+    <section class="slide" data-section="第三節｜模擬練習與總結" data-title="模組一模擬練習題（第 4–6 題）">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line">
+            <span class="meta-sec">第三節｜考前／課後模擬練習</span>
+            <span class="meta-flag">模擬練習（4–6 題・不與正式卷重複）</span>
+          </div>
+          <h2 class="slide-title">模組一法規模擬練習（第 4–6 題）</h2>
+        </div>
+        <span class="page-ref">模擬題 4–6 / 10</span>
+      </div>
+      <div class="slide-body">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <span class="quiz-score" style="font-weight:700; color:var(--mod-primary);">作答進度：0 / 3 題</span>
+          <button type="button" class="btn-subtle quiz-reset">重置本頁</button>
+        </div>
+        <div class="quiz-list">
+          <div class="quiz-item" data-answer="A">
+            <div class="quiz-q">4. 依據我國 2023 年修正公布之《特殊教育法》與《施行細則》，關於 IEP 訂定時限與保存期限之敘述，下列何者完全正確？</div>
+            <div class="quiz-options">
+              <button type="button" class="quiz-opt" data-opt="A">(A) 新生開學前訂初步 IEP、開學後一月內修正；資料自畢業或離校後保存十年</button>
+              <button type="button" class="quiz-opt" data-opt="B">(B) 在學生與新生皆於開學後一個月內訂定；資料保存五年</button>
+              <button type="button" class="quiz-opt" data-opt="C">(C) 大專 ISP 須於開學前一個月完成；資料保存七年</button>
+              <button type="button" class="quiz-opt" data-opt="D">(D) 幼兒園免訂 IEP，僅須保留三年觀察紀錄</button>
+            </div>
+            <div class="quiz-feedback"><strong>解析（答案 A，p.72–75, 78–81）：</strong>2023 新制明定幼兒園準用 IEP、新生開學前初步＋開學後一月修正、ISP 加退選後一月內、畢業離校保存十年。</div>
+          </div>
+
+          <div class="quiz-item" data-answer="C">
+            <div class="quiz-q">5. 我國高等教育階段「個別化支持計畫（ISP）」與高級中等以下學校「IEP」相較，<strong>不再列入</strong>的兩項內容為何？</div>
+            <div class="quiz-options">
+              <button type="button" class="quiz-opt" data-opt="A">(A) 學生能力現況與需求評估；轉銜輔導及服務內容</button>
+              <button type="button" class="quiz-opt" data-opt="B">(B) 學生所需特教與支持策略；學生家庭狀況</button>
+              <button type="button" class="quiz-opt" data-opt="C">(C) 學年與學期教育目標及其評量方式日期標準；行為功能介入方案及行政支援</button>
+              <button type="button" class="quiz-opt" data-opt="D">(D) 家庭狀況；轉銜輔導及服務內容</button>
+            </div>
+            <div class="quiz-feedback"><strong>解析（答案 C，p.86）：</strong>大專課程自主且非義務教育，ISP 精簡為三項，不再列入學年學期教育目標與評量，以及行為功能介入方案及行政支援。</div>
+          </div>
+
+          <div class="quiz-item" data-answer="B">
+            <div class="quiz-q">6. 比較我國大專「個別化支持計畫（ISP）」與美國大學「504 計畫」，下列敘述何者最精準？</div>
+            <div class="quiz-options">
+              <button type="button" class="quiz-opt" data-opt="A">(A) 兩者均強制提供大量特教教師一對一抽離課程</button>
+              <button type="button" class="quiz-opt" data-opt="B">(B) 兩者實質協助皆偏重學習調整與支持，但最大差異在於我國 ISP 受特教法強制規範期程與會議程序</button>
+              <button type="button" class="quiz-opt" data-opt="C">(C) 美國 504 計畫有全國統一強制格式與開會時間表，我國 ISP 則完全沒有規定</button>
+              <button type="button" class="quiz-opt" data-opt="D">(D) 兩者皆僅適用於國小與國中義務教育階段</button>
+            </div>
+            <div class="quiz-feedback"><strong>解析（答案 B，p.88）：</strong>我國 ISP 內容神似美國 504，但受《特教法》明確程序與時限約束，而美國 504 未有強制細節標準，各大學作法不一。</div>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        第 4–6 題全為我國 2023 修法與高教 ISP 核心，核對完馬上接第 7–10 題。
+      </div>
+    </section>
+
+    <!-- P.26 模組一模擬練習題（7-8 題） -->
+    <section class="slide" data-section="第三節｜模擬練習與總結" data-title="模組一模擬練習題（第 7–8 題）">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line">
+            <span class="meta-sec">第三節｜考前／課後模擬練習</span>
+            <span class="meta-flag">模擬練習（7–8 題・不與正式卷重複）</span>
+          </div>
+          <h2 class="slide-title">模組一法規模擬練習（第 7–8 題）</h2>
+        </div>
+        <span class="page-ref">模擬題 7–8 / 10</span>
+      </div>
+      <div class="slide-body">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <span class="quiz-score" style="font-weight:700; color:var(--mod-primary);">作答進度：0 / 2 題</span>
+          <button type="button" class="btn-subtle quiz-reset">重置本頁</button>
+        </div>
+        <div class="quiz-list">
+          <div class="quiz-item" data-answer="D">
+            <div class="quiz-q">7. 依據 2024 年《特殊教育學生及幼兒支持服務辦法》與課本第三章觀點，身心障礙學生所需之「輔助科技設備與服務（含教育及運動輔具）」應載明於我國 IEP 的哪一法定項目中？</div>
+            <div class="quiz-options">
+              <button type="button" class="quiz-opt" data-opt="A">(A) 項目一：學生家庭狀況</button>
+              <button type="button" class="quiz-opt" data-opt="B">(B) 項目四：行為功能介入方案</button>
+              <button type="button" class="quiz-opt" data-opt="C">(C) 不得寫入 IEP，僅能私下口頭約定</button>
+              <button type="button" class="quiz-opt" data-opt="D">(D) 項目二：學生所需特殊教育、相關服務及支持策略中之「學生所需支持策略」</button>
+            </div>
+            <div class="quiz-feedback"><strong>解析（答案 D，p.98–99）：</strong>依支持服務辦法第 8、19 條及表 3-4，輔助科技設備與服務（含訓練維護與運動輔具）應記載於項目二「學生所需支持策略」。</div>
+          </div>
+
+          <div class="quiz-item" data-answer="A">
+            <div class="quiz-q">8. 關於 2023 年《各教育階段身心障礙學生與幼兒轉銜輔導及服務辦法》與課本「婚禮 vs. 嫁妝」之省思，下列敘述何者正確？</div>
+            <div class="quiz-options">
+              <button type="button" class="quiz-opt" data-opt="A">(A) 跨入國小或國中階段應於安置前一個月開轉銜會議；除了轉銜會議（婚禮），更須重視平時在學的能力訓練（嫁妝）</button>
+              <button type="button" class="quiz-opt" data-opt="B">(B) 我國轉銜僅從高三開始啟動，幼兒園與國中小完全無須辦理</button>
+              <button type="button" class="quiz-opt" data-opt="C">(C) 生涯轉銜計畫與 IEP 各自獨立，不得納入 IEP 之中</button>
+              <button type="button" class="quiz-opt" data-opt="D">(D) 只要辦完隆重的轉銜會議即完成轉銜教育，無需於平時課程進行適應訓練</button>
+            </div>
+            <div class="quiz-feedback"><strong>解析（答案 A，p.94–96）：</strong>依該辦法第 3、6 條，生涯轉銜計畫應納入 IEP/ISP，且跨入國小與國中應於安置前一個月開轉銜會議；作者並以「嫁妝」提醒在學期間能力訓練的重要。</div>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        第 7、8 題檢驗今天第二節剛學過的最新子法（2024 支持服務辦法與 2023 轉銜辦法）。
+      </div>
+    </section>
+
+    <!-- P.27 模組一模擬練習題（9-10 題） -->
+    <section class="slide" data-section="第三節｜模擬練習與總結" data-title="模組一模擬練習題（第 9–10 題）">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line">
+            <span class="meta-sec">第三節｜考前／課後模擬練習</span>
+            <span class="meta-flag">模擬練習（9–10 題・不與正式卷重複）</span>
+          </div>
+          <h2 class="slide-title">模組一法規模擬練習（第 9–10 題）</h2>
+        </div>
+        <span class="page-ref">模擬題 9–10 / 10</span>
+      </div>
+      <div class="slide-body">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <span class="quiz-score" style="font-weight:700; color:var(--mod-primary);">作答進度：0 / 2 題</span>
+          <button type="button" class="btn-subtle quiz-reset">重置本頁</button>
+        </div>
+        <div class="quiz-list">
+          <div class="quiz-item" data-answer="B">
+            <div class="quiz-q">9. 從適法性觀點來看，關於學校中「疑似身心障礙學生（尚未通過鑑輔會法定鑑定）」是否應為其擬訂法定 IEP，下列敘述何者符合課本立場？</div>
+            <div class="quiz-options">
+              <button type="button" class="quiz-opt" data-opt="A">(A) 只要任課老師懷疑學生有困難，依法就必須強制擬訂正式 IEP</button>
+              <button type="button" class="quiz-opt" data-opt="B">(B) 疑似生尚未具《特教法》法定身分，依法不需為其擬訂 IEP，宜先以普通教育補救或差異化支持協助</button>
+              <button type="button" class="quiz-opt" data-opt="C">(C) 疑似生應改訂高等教育之 ISP</button>
+              <button type="button" class="quiz-opt" data-opt="D">(D) 疑似生必須直接安置於特教學校</button>
+            </div>
+            <div class="quiz-feedback"><strong>解析（答案 B，p.101）：</strong>依適法性原則，僅通過法定鑑定標準之身障學生始適用《特教法》之 IEP，疑似生依法不需擬訂 IEP。</div>
+          </div>
+
+          <div class="quiz-item" data-answer="C">
+            <div class="quiz-q">10. 根據 Serna（2022）及課本對學生本人參與 IEP 會議之探討，自我決策（self-determination）包含自主行動、自我管理、自我賦權與自我實現四能力；然而國外實證研究（如 Mason 等人, 2002；Hawbaker, 2007）發現學生實際參與成效有限的主要原因為何？</div>
+            <div class="quiz-options">
+              <button type="button" class="quiz-opt" data-opt="A">(A) 法律禁止所有中學生進入會議室</button>
+              <button type="button" class="quiz-opt" data-opt="B">(B) 家長普遍反對孩子表達自己的興趣</button>
+              <button type="button" class="quiz-opt" data-opt="C">(C) 學生缺乏對 IEP 會議目的之了解，且未接受足夠的會前培訓與支持資源</button>
+              <button type="button" class="quiz-opt" data-opt="D">(D) 自我決策僅適用於資賦優異學生</button>
+            </div>
+            <div class="quiz-feedback"><strong>解析（答案 C，p.100）：</strong>實證研究顯示僅讓學生「出席」並不足夠，教師必須提供適當的會前培訓與支持，才能真正發揮自我倡議成效。</div>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        10 題講評完畢後，請同學對照自己剛剛在考卷上的表現，記錄最需要加強的章節。
+      </div>
+    </section>
+
+    <!-- P.28 考後錯誤率統計與澄清 -->
+    <section class="slide" data-section="第三節｜隨堂測驗一" data-title="考後即時回饋：最容易答錯的題型統計">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">第三節｜考後診斷</span></div>
+          <h2 class="slide-title">考後即時檢視：哪一個區塊最容易出錯？</h2>
+        </div>
+        <span class="page-ref">考後回饋</span>
+      </div>
+      <div class="slide-body">
+        <div class="panel-clean">
+          <h3>舉手回報自己剛才答錯或猶豫最久的題目類型（教師即時補強）</h3>
+          <div class="poll-widget" style="margin-top:10px;">
+            <div class="poll-row">
+              <span class="poll-label">美國 IDEA vs. 504 細項</span>
+              <div class="poll-bar-wrap"><div class="poll-bar-fill"></div></div>
+              <div class="poll-controls">
+                <span class="poll-count">0 人 (0%)</span>
+                <button type="button" class="poll-btn poll-minus">－</button>
+                <button type="button" class="poll-btn poll-plus">＋</button>
+              </div>
+            </div>
+            <div class="poll-row">
+              <span class="poll-label">我國 2023 期程與保存年限</span>
+              <div class="poll-bar-wrap"><div class="poll-bar-fill"></div></div>
+              <div class="poll-controls">
+                <span class="poll-count">0 人 (0%)</span>
+                <button type="button" class="poll-btn poll-minus">－</button>
+                <button type="button" class="poll-btn poll-plus">＋</button>
+              </div>
+            </div>
+            <div class="poll-row">
+              <span class="poll-label">高教 ISP vs. 美國 504</span>
+              <div class="poll-bar-wrap"><div class="poll-bar-fill"></div></div>
+              <div class="poll-controls">
+                <span class="poll-count">0 人 (0%)</span>
+                <button type="button" class="poll-btn poll-minus">－</button>
+                <button type="button" class="poll-btn poll-plus">＋</button>
+              </div>
+            </div>
+            <div class="poll-row">
+              <span class="poll-label">輔具歸屬／轉銜／疑似生</span>
+              <div class="poll-bar-wrap"><div class="poll-bar-fill"></div></div>
+              <div class="poll-controls">
+                <span class="poll-count">0 人 (0%)</span>
+                <button type="button" class="poll-btn poll-minus">－</button>
+                <button type="button" class="poll-btn poll-plus">＋</button>
+              </div>
+            </div>
+            <div class="poll-footer">
+              <span class="poll-total">合計：0 人</span>
+              <button type="button" class="btn-subtle poll-reset">歸零</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        透過這 2 分鐘的即時舉手統計，老師可以立刻知道全班哪個法規觀念還不穩，第 8 週期中總複習時就能精準回補。
+      </div>
+    </section>
+
+    <!-- P.29 課後整理建議 -->
+    <section class="slide" data-section="模組一總結" data-title="模組一總檢核：期中筆試第一波複習清單">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">模組一收尾</span></div>
+          <h2 class="slide-title">模組一學習檢核清單（第一至三章完成）</h2>
+        </div>
+        <span class="page-ref">Ch.1–3 檢核</span>
+      </div>
+      <div class="slide-body">
+        <ul class="checklist">
+          <li><label><input type="checkbox"><span>能區辨 IEP 與教案（表 1-1），並說明為何不能再寫「80%」與「連續三次」。</span></label></li>
+          <li><label><input type="checkbox"><span>能區辨美國 IDEIA（IEP）、IFSP、TP 與《復健法》504 計畫（表 2-1、表 2-4）。</span></label></li>
+          <li><label><input type="checkbox"><span>能說出我國 2023《特教法》與《施行細則》對 IEP（5 項）、ISP（3 項）、資優個別輔導（3 項）與十年保存之最新規定。</span></label></li>
+          <li><label><input type="checkbox"><span>能針對我國五大實務議題（歷程、家庭狀況、轉銜嫁妝、輔具歸屬項目二、本人參與與疑似生適法性）提出條理分明的觀點。</span></label></li>
+        </ul>
+      </div>
+      <div class="slide-notes">
+        期中筆試（第 9 週）的範圍是第 1–4 章，打完今天模組一（第 1–3 章）的底，期中範圍就已經完成四分之三！
+      </div>
+    </section>
+
+    <!-- P.30 本週重點回顧 -->
+    <section class="slide" data-section="模組一總結" data-title="第 5 週核心重點回顧">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">模組一總結</span></div>
+          <h2 class="slide-title">第 5 週重點回顧（第三章完結）</h2>
+        </div>
+        <span class="page-ref">Ch.3.2–3 小結</span>
+      </div>
+      <div class="slide-body">
+        <div class="cols-2">
+          <div class="panel-ruled">
+            <h3>1. 高教 ISP 與美國 504</h3>
+            <p style="font-size:0.93rem; color:var(--ink-secondary);">我國 ISP 精簡為 3 項（免訂學年學期目標與行為介入），實質神似美國大學 504 計畫，但具有《特教法》強制程序與時限。</p>
+          </div>
+          <div class="panel-ruled">
+            <h3>2. 台美法制結構差異</h3>
+            <p style="font-size:0.93rem; color:var(--ink-secondary);">美國單一法案細緻規範程序與地方行政代表；我國分散於母法、細則與多項子辦法，且延伸涵蓋大專與資優生。</p>
+          </div>
+          <div class="panel-ruled">
+            <h3>3. 轉銜與輔具實務落地</h3>
+            <p style="font-size:0.93rem; color:var(--ink-secondary);">轉銜不應只辦「婚禮（會議）」，更須平時累積「嫁妝（能力）」；教育與運動輔具應載明於 IEP 項目二「支持策略」。</p>
+          </div>
+          <div class="panel-ruled">
+            <h3>4. 培訓本人與嚴守適法性</h3>
+            <p style="font-size:0.93rem; color:var(--ink-secondary);">落實自我決策須搭配會前培訓；疑似身心障礙學生未通過法定鑑定，依法不須擬訂 IEP。</p>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        快速總結第三章後半段的四大重點。
+      </div>
+    </section>
+
+    <!-- P.31 模組轉換預告（深靛藍 → 松柏綠） -->
+    <section class="slide" data-section="模組一總結" data-title="跨入模組二：從法規走向正式課程與教學調整">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">模組轉換預告</span></div>
+          <h2 class="slide-title">模組一完結：下週起進入「模組二｜課程銜接與教學調整」</h2>
+        </div>
+        <span class="page-ref">模組一 → 模組二</span>
+      </div>
+      <div class="slide-body">
+        <div class="cols-2">
+          <div class="panel-ruled" style="border-top-color:var(--c-mod1);">
+            <div style="font-size:0.82rem; font-weight:700; color:var(--c-mod1);">已完成｜模組一（W1–5・深靛藍）</div>
+            <h3 style="color:var(--c-mod1);">法規基礎與跨國比較</h3>
+            <p style="font-size:0.93rem; color:var(--ink-secondary);">完成「依法行事」的骨架建立：懂法源、懂資格、懂 5W／4W／3W 與 2023 最新法定規範。</p>
+          </div>
+          <div class="panel-ruled" style="border-top-color:var(--c-mod2); background:#EDF4F1; padding:14px 18px;">
+            <div style="font-size:0.82rem; font-weight:700; color:var(--c-mod2);">即將展開｜模組二（W6–8・松柏綠）</div>
+            <h3 style="color:var(--c-mod2);">課程銜接與教學調整</h3>
+            <p style="font-size:0.93rem; color:var(--ink-primary);">進入第四章：連結十二年國教總綱、學校課程計畫、課程微調 vs. 課程調整、三層次系統與普通班差異化教學，建立幼／小／中／特跨類科共通語言！</p>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        預告下週投影片主題色將切換為「松柏綠（模組二）」，象徵我們從法規條文正式走進教室課程與教學調整現場。
+      </div>
+    </section>
+
+    <!-- P.32 下週預習與導覽 -->
+    <section class="slide" data-section="模組一總結" data-title="第 6 週預習提醒與章節導覽">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">下週預告</span></div>
+          <h2 class="slide-title">第 6 週預習提醒與導覽</h2>
+        </div>
+        <span class="page-ref">W5 → W6</span>
+      </div>
+      <div class="slide-body">
+        <div class="panel-tint">
+          <h3>下週（第 6 週）預習範圍</h3>
+          <ul class="plain-list" style="margin-top:8px;">
+            <li><strong>閱讀範圍：</strong>林素貞（2025）第四章第 1–2 節（p.103–135）——我國高級中等以下學校普通教育與特殊教育正式課程演變。</li>
+            <li><strong>課前思考：</strong>學校課程計畫是由校內哪個委員會審議通過？十二年國教上路後，身心障礙學生的正式課程與過去「獨立特教課綱」有何劃時代轉變？</li>
+            <li><strong>融入議題預告：</strong>多元文化教育、原住民族教育、性別平等教育。</li>
+          </ul>
+          <div style="margin-top:16px; display:flex; flex-wrap:wrap; gap:10px;">
+            <a href="week04.html" class="btn-subtle">← 上一週（第 4 週）</a>
+            <a href="index.html" class="btn-primary">返回 18 週課程總覽</a>
+            <button type="button" class="btn-subtle" onclick="document.getElementById('btnPrint').click()">列印本週講義與測驗卷</button>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        下課提醒：模組一全部結束，第 6 週進入十二年國教課程結構，請同學攜帶手機或筆電方便查閱總綱與領綱資料。
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="deck-footer">
+    <button type="button" id="btnPrev" class="nav-btn">← 上一頁</button>
+    <div class="slide-counter">
+      <span id="slideSectionName" class="sec-name">課前前導</span>
+      <span id="slideCounter">1 / 32</span>
+    </div>
+    <button type="button" id="btnNext" class="nav-btn">下一頁 →</button>
+  </footer>
+
+  <aside id="notesDrawer" class="notes-drawer" aria-label="補充說明與授課備忘">
+    <div class="notes-header">
+      <span>補充說明與授課備忘（按 N 鍵可快速開關）</span>
+      <button type="button" id="btnNotesClose" class="notes-close">關閉</button>
+    </div>
+    <div id="notesBody" class="notes-body"></div>
+  </aside>
+
+  <aside id="floatingTimer" class="floating-timer" aria-label="倒數計時器">
+    <div class="ft-head">
+      <span>課堂倒數計時</span>
+      <button type="button" id="btnTimerClose" class="tool-btn" style="padding:1px 7px;">關閉</button>
+    </div>
+    <div id="ftDisplay" class="ft-time">05:00</div>
+    <div class="ft-presets">
+      <button type="button" data-ft-sec="180">3 分</button>
+      <button type="button" data-ft-sec="300">5 分</button>
+      <button type="button" data-ft-sec="600">10 分</button>
+      <button type="button" data-ft-sec="900">15 分</button>
+      <button type="button" data-ft-sec="1200">20 分</button>
+    </div>
+    <div class="ft-actions">
+      <button type="button" id="ftStart" class="btn-primary">開始</button>
+      <button type="button" id="ftReset" class="btn-subtle">重設</button>
+    </div>
+  </aside>
+
+  <div id="overviewModal" class="overview-modal" role="dialog" aria-modal="true" aria-label="頁碼總覽">
+    <div class="overview-panel">
+      <div class="overview-head">
+        <h3>第 5 週投影片頁碼總覽（共 32 頁）</h3>
+        <button type="button" id="btnOverviewClose" class="tool-btn">關閉 ESC</button>
+      </div>
+      <div id="overviewGrid" class="overview-grid"></div>
+    </div>
+  </div>
+
+  <script src="assets/course-config.js"></script>
+  <script src="assets/slides.js"></script>
+</body>
+</html>
