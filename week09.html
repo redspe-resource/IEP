@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第 9 週｜期中筆試（第 1–4 章）暨試題講評</title>
+  <link rel="stylesheet" href="assets/slides.css">
+</head>
+<body class="deck-page" data-theme="exam">
+
+  <header class="deck-topbar">
+    <div class="topbar-left">
+      <a href="index.html" class="btn-home">← 課程總覽</a>
+      <span class="module-tag">期中評量｜第 9 週</span>
+      <span class="deck-title-mini">期中筆試（第 1–4 章全範圍）暨試題講評</span>
+    </div>
+    <div class="topbar-tools">
+      <button type="button" id="btnOverview" class="tool-btn">頁碼總覽 <kbd>G</kbd></button>
+      <button type="button" id="btnTimer" class="tool-btn">計時器 <kbd>T</kbd></button>
+      <button type="button" id="btnNotes" class="tool-btn">補充說明 <kbd>N</kbd></button>
+      <button type="button" id="btnPrint" class="tool-btn">列印講義</button>
+      <button type="button" id="btnFullscreen" class="tool-btn">全螢幕 <kbd>F</kbd></button>
+    </div>
+  </header>
+
+  <div class="deck-progress">
+    <div id="deckProgressBar" class="deck-progress-bar"></div>
+  </div>
+
+  <main class="deck-stage">
+
+    <!-- P.1 封面 -->
+    <section class="slide slide-cover" data-section="考前準備" data-title="第 9 週封面：期中筆試暨試題講評">
+      <div class="cover-top-meta">
+        <span>國立臺東大學 115 學年度第 2 學期｜師資培育中心各教育學程</span>
+        <span class="mod-label">期中評量週（佔學期總成績 25%）</span>
+      </div>
+      <div class="cover-center">
+        <div class="cover-week">第 9 週｜星期四 18:00–21:00（3 小時）</div>
+        <h1 class="cover-title">期中筆試（第 1–4 章）<br>暨重點試題講評</h1>
+        <p class="cover-subtitle">
+          18:10–20:00 比照教師資格考試題型實施 110 分鐘閉書筆試（單選 45%、問答申論 25%、素養情境綜合 30%）；
+          20:10–21:00 進行高頻考點講評、評分規準解析與下半學期實作模組銜接。
+        </p>
+      </div>
+      <div class="cover-bottom-grid">
+        <div class="cover-info-item">
+          <div class="k">測驗範圍</div>
+          <div class="v">林素貞（2025）第四版<br>第一至四章（p.1–158）</div>
+        </div>
+        <div class="cover-info-item">
+          <div class="k">評量比重</div>
+          <div class="v">期中筆試 25%<br>（閉書紙筆測驗）</div>
+        </div>
+        <div class="cover-info-item">
+          <div class="k">時間配置</div>
+          <div class="v">18:10–20:00 正式施測<br>20:10–21:00 試題講評</div>
+        </div>
+        <div class="cover-info-item">
+          <div class="k">授課教師</div>
+          <div class="v">石庭亦<br>redlotu@ttct.edu.tw</div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        為維護評量公平，本公開網頁不收錄正式紙本試卷原題，僅提供考場倒數計時、試場規範、考後高頻迷思剖析與評分規準說明。
+      </div>
+    </section>
+
+    <!-- P.2 當日時間軸 -->
+    <section class="slide" data-section="考前準備" data-title="今晚期中筆試與講評時間軸">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">當日時程</span></div>
+          <h2 class="slide-title">第 9 週期中評量當日流程表</h2>
+        </div>
+        <span class="page-ref">18:00–21:00</span>
+      </div>
+      <div class="slide-body">
+        <table class="styled-table">
+          <thead>
+            <tr>
+              <th style="width:24%;">時段</th>
+              <th style="width:26%;">階段</th>
+              <th>進行事項</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>18:00–18:10</strong></td>
+              <td>就座與清場</td>
+              <td>依座位間隔入座、桌面淨空（僅留原子筆、立可帶與水壺）、手機關靜音收進書包並放於講台或袋內。</td>
+            </tr>
+            <tr>
+              <td><strong>18:10–20:00</strong></td>
+              <td>正式筆試（110 分鐘）</td>
+              <td>核對試卷頁數與題號，依序完成單選、問答申論與素養情境綜合題；開考 40 分鐘後始得提前交卷。</td>
+            </tr>
+            <tr>
+              <td><strong>20:00–20:10</strong></td>
+              <td>收卷與休息</td>
+              <td>準時停筆收齊試卷與答案卷，全班中場休息 10 分鐘。</td>
+            </tr>
+            <tr>
+              <td><strong>20:10–21:00</strong></td>
+              <td>講評與模組銜接</td>
+              <td>針對高難度題型、評分規準與常見盲點逐項講評，並預告下半學期模組三、四實作規劃。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="slide-notes">
+        提醒同學 20:10 仍有正式講評與下半學期分組提醒，請考完休息後準時回到教室，勿直接離席。
+      </div>
+    </section>
+
+    <!-- P.3 考場規範與配時建議 -->
+    <section class="slide" data-section="考前準備" data-title="考場規範與 110 分鐘配時策略">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line">
+            <span class="meta-sec">考前宣導</span>
+            <span class="meta-flag">閉書測驗</span>
+          </div>
+          <h2 class="slide-title">考場規則與 110 分鐘最佳時間分配</h2>
+        </div>
+        <span class="page-ref">應試須知</span>
+      </div>
+      <div class="slide-body">
+        <div class="cols-2">
+          <div class="panel-ruled">
+            <h3>考場紀律與作答規範</h3>
+            <ul class="plain-list" style="margin-top:8px; font-size:0.93rem;">
+              <li>收到試卷後請先寫上<strong>學號、系所／學程與姓名</strong>，並檢查印刷是否完整。</li>
+              <li>本測驗為閉書考試，嚴禁查閱課本、筆記、手機或交談；違反者依校規處理。</li>
+              <li>問答與情境題務必<strong>標明大題與子題編號</strong>，分點條列書寫，字跡清楚。</li>
+            </ul>
+          </div>
+          <div class="panel-tint">
+            <h3>三大題型建議作答配時</h3>
+            <ul class="plain-list" style="margin-top:8px; font-size:0.93rem;">
+              <li><strong>第一部分｜單選題（45%）：</strong>約 <strong>25–30 分鐘</strong>，留意「何者錯誤／不屬於」等反向關鍵字。</li>
+              <li><strong>第二部分｜問答申論（25%）：</strong>約 <strong>35 分鐘</strong>，先列骨幹標題再補法條與課本論點。</li>
+              <li><strong>第三部分｜素養情境（30%）：</strong>約 <strong>40 分鐘</strong>，逐項確認是否遺漏「標明微調／調整」等子要求。</li>
+              <li><strong>最終檢核（5–10 分鐘）：</strong>檢查姓名學號、選擇題是否漏填。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        18:08 發卷、確認卷面無誤後，翻至 P.4 啟動 110 分鐘倒數計時器！
+      </div>
+    </section>
+
+    <!-- P.4 正式考場 110 分鐘計時器 -->
+    <section class="slide" data-section="正式施測" data-title="期中筆試正式施測（110 分鐘倒數計時）">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line">
+            <span class="meta-sec">正式施測畫面</span>
+            <span class="meta-flag">18:10–20:00（110 分鐘）</span>
+          </div>
+          <h2 class="slide-title">期中筆試進行中：請保持安靜獨立作答</h2>
+        </div>
+        <span class="page-ref">佔總成績 25%</span>
+      </div>
+      <div class="slide-body">
+        <div class="cols-asym">
+          <div class="panel">
+            <h3>提醒事項</h3>
+            <ul class="plain-list" style="margin-top:8px; font-size:0.95rem;">
+              <li>請確認答案卷上已填妥<strong>學號與姓名</strong>。</li>
+              <li>遇題意疑問請舉手向監考教師確認，切勿與鄰座交談。</li>
+              <li><strong>開考 40 分鐘後</strong>（18:50 起）可舉手安靜交卷；<strong>20:00 準時停筆收卷</strong>。</li>
+              <li>考畢休息 10 分鐘，<strong>20:10 準時開始重點試題講評</strong>。</li>
+            </ul>
+          </div>
+
+          <div class="inline-timer" data-seconds="6600">
+            <div style="font-size:0.92rem; opacity:0.88;">期中筆試 倒數計時</div>
+            <div class="timer-display">110:00</div>
+            <div class="timer-btn-row">
+              <button type="button" class="btn-timer-ghost it-preset" data-seconds="6600">110 分</button>
+              <button type="button" class="btn-timer-ghost it-preset" data-seconds="3600">60 分</button>
+              <button type="button" class="btn-timer-ghost it-preset" data-seconds="1800">30 分</button>
+              <button type="button" class="btn-timer-ghost it-preset" data-seconds="600">10 分</button>
+            </div>
+            <div class="timer-btn-row" style="margin-top:4px;">
+              <button type="button" class="btn-timer-solid it-start">開始計時</button>
+              <button type="button" class="btn-timer-ghost it-reset">重設</button>
+            </div>
+            <div style="font-size:0.78rem; opacity:0.72;">施測期間請停留於本頁，結束時將發出三聲鐘響</div>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        施測全程停留於 P.4，結束前 10 分鐘口頭提醒一次即可。
+      </div>
+    </section>
+
+    <!-- P.5 收卷與中場休息 -->
+    <section class="slide" data-section="正式施測" data-title="考試結束：收卷核對與中場休息 10 分鐘">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">20:00 收卷休息</span></div>
+          <h2 class="slide-title">筆試時間結束：請停筆交卷，休息 10 分鐘</h2>
+        </div>
+        <span class="page-ref">20:00–20:10</span>
+      </div>
+      <div class="slide-body">
+        <div class="cols-asym">
+          <div class="panel-tint">
+            <h3>收卷確認</h3>
+            <ul class="plain-list" style="margin-top:8px; font-size:0.95rem;">
+              <li>請確認試卷與答案卷皆已書寫姓名、學號並全數繳回。</li>
+              <li>20:10 將準時開始<strong>重點試題講評</strong>，現在可取出課本與筆記準備核對。</li>
+            </ul>
+          </div>
+          <div class="inline-timer" data-seconds="600">
+            <div style="font-size:0.92rem; opacity:0.88;">中場休息倒數</div>
+            <div class="timer-display">10:00</div>
+            <div class="timer-btn-row">
+              <button type="button" class="btn-timer-solid it-start">開始休息計時</button>
+              <button type="button" class="btn-timer-ghost it-reset">重設</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        清點試卷份數與簽到人數完全相符後，準備 20:10 的講評。
+      </div>
+    </section>
+
+    <!-- P.6 考後體感難度投票 -->
+    <section class="slide" data-section="試題講評" data-title="考後即時回饋：哪一大題最具挑戰性？">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">20:10 試題講評開場</span></div>
+          <h2 class="slide-title">考後即時檢視：剛剛哪個區塊最讓你猶豫？</h2>
+        </div>
+        <span class="page-ref">即時回饋</span>
+      </div>
+      <div class="slide-body">
+        <div class="panel-clean">
+          <h3>舉手回報自覺難度最高或最耗時的題型（教師據以調整講評重點）</h3>
+          <div class="poll-widget" style="margin-top:10px;">
+            <div class="poll-row">
+              <span class="poll-label">單選：美國法規與文件比較</span>
+              <div class="poll-bar-wrap"><div class="poll-bar-fill"></div></div>
+              <div class="poll-controls">
+                <span class="poll-count">0 人 (0%)</span>
+                <button type="button" class="poll-btn poll-minus">－</button>
+                <button type="button" class="poll-btn poll-plus">＋</button>
+              </div>
+            </div>
+            <div class="poll-row">
+              <span class="poll-label">單選：我國 2023 新制與 ISP</span>
+              <div class="poll-bar-wrap"><div class="poll-bar-fill"></div></div>
+              <div class="poll-controls">
+                <span class="poll-count">0 人 (0%)</span>
+                <button type="button" class="poll-btn poll-minus">－</button>
+                <button type="button" class="poll-btn poll-plus">＋</button>
+              </div>
+            </div>
+            <div class="poll-row">
+              <span class="poll-label">問答／申論：比較與架構展開</span>
+              <div class="poll-bar-wrap"><div class="poll-bar-fill"></div></div>
+              <div class="poll-controls">
+                <span class="poll-count">0 人 (0%)</span>
+                <button type="button" class="poll-btn poll-minus">－</button>
+                <button type="button" class="poll-btn poll-plus">＋</button>
+              </div>
+            </div>
+            <div class="poll-row">
+              <span class="poll-label">情境綜合題：四大向度與分工</span>
+              <div class="poll-bar-wrap"><div class="poll-bar-fill"></div></div>
+              <div class="poll-controls">
+                <span class="poll-count">0 人 (0%)</span>
+                <button type="button" class="poll-btn poll-minus">－</button>
+                <button type="button" class="poll-btn poll-plus">＋</button>
+              </div>
+            </div>
+            <div class="poll-footer">
+              <span class="poll-total">合計：0 人</span>
+              <button type="button" class="btn-subtle poll-reset">歸零</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        花 2 分鐘了解全班考後體感，接下來系統性梳理四章高頻迷思與三大題型評分重點。
+      </div>
+    </section>
+
+    <!-- P.7 單選講評（一）：Ch.1 迷思剖析 -->
+    <section class="slide" data-section="試題講評" data-title="單選重點講評（一）：第一章導論與評量迷思">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">試題講評｜Ch.1 核對</span></div>
+          <h2 class="slide-title">第一章核心觀念核對：IEP 定位與傳統評量盲點</h2>
+        </div>
+        <span class="page-ref">課本 p.1–18</span>
+      </div>
+      <div class="slide-body">
+        <div class="cols-2">
+          <div class="panel-ruled">
+            <h3>為何批判「正確率 80%／連續三次」？</h3>
+            <p style="font-size:0.93rem; color:var(--ink-secondary); margin-top:6px;">
+              不是因為違反多元評量條文，而是因為「學會 80%」無法明確對應實際教學評量題目與精熟水準，與教學現場嚴重脫節——這正是下半學期（第 13 週）導入<strong>課程本位測量（CBM）</strong>的起點。
+            </p>
+          </div>
+          <div class="panel-ruled">
+            <h3>圖 1-1 權責與表 1-1 本質對照</h3>
+            <p style="font-size:0.93rem; color:var(--ink-secondary); margin-top:6px;">
+              鑑定、安置、重新評估由<strong>鑑輔會</strong>把關（前 5 步）；IEP 擬訂、執行與成效評量則屬<strong>學校端</strong>核心職責（後 3 步）。IEP 是目標導向的「菜單」，不可寫成逐分鐘的「教案食譜」。
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        引導同學打開課本 p.7 與 p.10 對照，並預告「評量標準迷思」將在第 13 週徹底拆解並實作改寫。
+      </div>
+    </section>
+
+    <!-- P.8 單選講評（二）：Ch.2 美國法規剖析 -->
+    <section class="slide" data-section="試題講評" data-title="單選重點講評（二）：第二章美國法規與四大文件">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">試題講評｜Ch.2 核對</span></div>
+          <h2 class="slide-title">第二章核心觀念核對：IDEIA、FAPE／LRE 與 504</h2>
+        </div>
+        <span class="page-ref">課本 p.19–64</span>
+      </div>
+      <div class="slide-body">
+        <div class="panel">
+          <ul class="plain-list" style="font-size:0.93rem;">
+            <li><strong>身障生 ≠ 特教生：</strong>在美國須符合 IDEIA 13 類標準，且「<strong>因障礙不利影響教育表現而需特別設計教學</strong>」，始取得 IEP 資格；未符合者則由《復健法》504 條款提供反歧視合理調整。</li>
+            <li><strong>FAPE 與 LRE：</strong>免費、適當公立教育（Rowley 案確立「適當 ≠ 最好」）；最少限制環境（以普通班為優先考量，而非直接抽離至特教學校）。</li>
+            <li><strong>終止年齡陷阱：</strong>美國 IDEA 止於高中階段（最長延至 21 歲）；升讀大學後<strong>不再有法定 IEP</strong>，由學生主動向校方申請 504 合理調整。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="slide-notes">
+        特別點出「美國大學沒有 IEP」是歷年教檢最高頻的陷阱選項之一！
+      </div>
+    </section>
+
+    <!-- P.9 單選講評（三）：Ch.3 我國 2023 新制剖析 -->
+    <section class="slide" data-section="試題講評" data-title="單選重點講評（三）：第三章我國 2023 新制、ISP 與重評">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">試題講評｜Ch.3 核對</span></div>
+          <h2 class="slide-title">第三章核心觀念核對：法定五項、ISP 三項與實務紅線</h2>
+        </div>
+        <span class="page-ref">課本 p.65–102</span>
+      </div>
+      <div class="slide-body">
+        <div class="cols-2">
+          <div class="panel-ruled">
+            <h3>數字與項目精準記憶</h3>
+            <ul class="plain-list" style="margin-top:6px; font-size:0.91rem;">
+              <li><strong>保存年限（2023 新增）：</strong>自學生畢業或離校後保存 <strong>10 年</strong>。</li>
+              <li><strong>IEP（5 項，2 歲至高中）vs. ISP（3 項，高教）：</strong>ISP 不再列入「學年學期目標與評量」及「行為功能介入方案」。</li>
+              <li><strong>評量日期欄位（表 3-4）：</strong>學期初會議時為未來式，原則上<strong>維持空白</strong>，待達成時填記實際年月日。</li>
+            </ul>
+          </div>
+          <div class="panel-ruled">
+            <h3>鑑定重評與適法邊界</h3>
+            <ul class="plain-list" style="margin-top:6px; font-size:0.91rem;">
+              <li><strong>跨階段重評（鑑定辦法 §25）：</strong>原則跨教育階段辦理，身障生須檢附校內實施成效與 <strong>IEP 或 ISP</strong>。</li>
+              <li><strong>大賣場化陷阱：</strong>每日家庭聯絡簿與原始段考試卷影本<strong>非屬</strong>法定五項內容。</li>
+              <li><strong>疑似生與輔具：</strong>疑似生依法不需 IEP；教育及運動輔具載於項目二支持策略。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        這些數字與法條細節在下半學期寫正式 IEP（模組三、四）時會反覆用到，務必趁考完立刻校正到位。
+      </div>
+    </section>
+
+    <!-- P.10 單選講評（四）：Ch.4 課程調整與公開保密剖析 -->
+    <section class="slide" data-section="試題講評" data-title="單選重點講評（四）：第四章課程演變、微調與保密紅線">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">試題講評｜Ch.4 核對</span></div>
+          <h2 class="slide-title">第四章核心觀念核對：審議、微調、三層次與歷程互通</h2>
+        </div>
+        <span class="page-ref">課本 p.103–158</span>
+      </div>
+      <div class="slide-body">
+        <div class="panel">
+          <ul class="plain-list" style="font-size:0.93rem;">
+            <li><strong>校內審議：</strong>全校課程計畫經<strong>課程發展委員會</strong>審議通過報備查；特教班課程先經<strong>特推會</strong>再送<strong>課發會</strong>。</li>
+            <li><strong>微調 vs. 調整（Polloway 等，2018）：</strong>報讀、放大字體、延長時間不改課程內容與標準 → <strong>課程微調</strong>；刪減單元或改為生活找零 → <strong>課程調整</strong>。</li>
+            <li><strong>三層次與四大向度：</strong>Hoover &amp; Patton 第一層核心差異化涵蓋 <strong>80%–85%</strong>；2019 實施規範明定<strong>學習內容、歷程、環境、評量</strong>四大向度。</li>
+            <li><strong>互通與保密：</strong>差異化教學與 IEP 共享「評估 → 計畫 → 執行 → 評鑑」循環；1–12 校課公開、IEP 嚴格保密。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="slide-notes">
+        第四章的四個重點正好對接單選題最後四題，請同學對照檢查自己的理解是否完全無誤。
+      </div>
+    </section>
+
+    <!-- P.11 問答申論講評（一）：評分規準 -->
+    <section class="slide" data-section="試題講評" data-title="問答申論題評分規準解析（一）：跨制度比較與轉銜意義">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">試題講評｜問答題評分規準（1/2）</span></div>
+          <h2 class="slide-title">問答申論評分邏輯（一）：比較類題型如何拿滿分？</h2>
+        </div>
+        <span class="page-ref">佔 25%（第 1 題）</span>
+      </div>
+      <div class="slide-body">
+        <div class="cols-3">
+          <div class="panel-ruled">
+            <h3>向度 1：法源與適用階段</h3>
+            <p style="font-size:0.9rem; color:var(--ink-secondary); margin-top:4px;">清楚寫出我國 IEP（特教法、2 歲至高中）、我國 ISP（特教法、高教大專）與美國 504（復健法反歧視、各級含大學、不限 IDEA 資格）。</p>
+          </div>
+          <div class="panel-ruled">
+            <h3>向度 2：核心目的與項目</h3>
+            <p style="font-size:0.9rem; color:var(--ink-secondary); margin-top:4px;">具體點出 IEP 5 項 vs. ISP 3 項（少了學年學期目標與行為功能介入）vs. 504 聚焦平等參與合理調整，以及我國 ISP 具法定期程約束之差異。</p>
+          </div>
+          <div class="panel-ruled">
+            <h3>向度 3：對跨階段轉銜意義</h3>
+            <p style="font-size:0.9rem; color:var(--ink-secondary); margin-top:4px;">扣回未來跨類科教師實務：高中前即應提前培養學生「自我決策與自我倡議能力」，以免升大學或步入社會後不會主動申請資源。</p>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        提醒同學：比較題若只零散各寫一段、沒有對應「同一向度比較異同」，通常會少拿 2–3 分結構分。
+      </div>
+    </section>
+
+    <!-- P.12 問答申論講評（二）：評分規準 -->
+    <section class="slide" data-section="試題講評" data-title="問答申論題評分規準解析（二）：防範 IEP 膨脹與導入普通課程">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">試題講評｜問答題評分規準（2/2）</span></div>
+          <h2 class="slide-title">問答申論評分邏輯（二）：回應「大賣場 vs. 專賣店」議題</h2>
+        </div>
+        <span class="page-ref">佔 25%（第 2 題）</span>
+      </div>
+      <div class="slide-body">
+        <div class="cols-2">
+          <div class="panel">
+            <h3>膨脹成因剖析（前段得分點）</h3>
+            <ul class="plain-list" style="margin-top:6px; font-size:0.91rem;">
+              <li>縣市與評鑑委員詮釋分歧，學校為應付評鑑不斷加欄位。</li>
+              <li>把「學習檔案、聯絡簿、詳細教案」混入法定 IEP 之中。</li>
+              <li>法條未綁定格式導致現場防禦性堆砌文書。</li>
+            </ul>
+          </div>
+          <div class="panel-tint">
+            <h3>從普通課程導入解方（後段得分點）</h3>
+            <ul class="plain-list" style="margin-top:6px; font-size:0.91rem;">
+              <li>釐清三者邊界：學校課程計畫（全校藍圖）＋普通班差異化（日常主體）＋IEP（獨特需求調整與法定承諾）。</li>
+              <li>只針對「因障礙衍生之調整與支持」精準登錄 IEP，不必複製貼上所有未調整之普通課程內容。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        這題正是全書最核心的寫作哲學，也是下半學期寫期末 IEP 時最重要的防呆準則。
+      </div>
+    </section>
+
+    <!-- P.13 情境綜合題講評（一） -->
+    <section class="slide" data-section="試題講評" data-title="素養情境綜合題評分規準（一）：法規與公平回應">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">試題講評｜情境綜合題（1/3）</span></div>
+          <h2 class="slide-title">情境題第 1 小題高分檢核：法條＋實質公平＋同理溝通</h2>
+        </div>
+        <span class="page-ref">佔 30%（子題 1）</span>
+      </div>
+      <div class="slide-body">
+        <div class="panel-ruled">
+          <h3>三項核心評分指標</h3>
+          <ol class="plain-list" style="margin-top:8px; font-size:0.94rem;">
+            <li><strong>法源錨定：</strong>明確引用《特教法》§22（課程教材教法評量保持彈性）與《特教課程教材教法及評量方式實施辦法》§2，說明經 IEP 會議決議之調整具法定正當性。</li>
+            <li><strong>理念區辨：</strong>清楚說明「實質公平（給眼鏡看清黑板）≠ 齊頭式平等（大家不戴眼鏡）」，並點出課程微調並未降低及格標準。</li>
+            <li><strong>班級經營回應：</strong>提出具體降低阻力之作法（例如採 UDL 全班共用結構化筆記鷹架、結合班級特教宣導建立正向共融）。</li>
+          </ol>
+        </div>
+      </div>
+      <div class="slide-notes">
+        很多同學只寫「要有愛心包容」，卻漏引法條與微調概念——在教檢閱卷裡，法源與專業術語是拉開分數的關鍵。
+      </div>
+    </section>
+
+    <!-- P.14 情境綜合題講評（二） -->
+    <section class="slide" data-section="試題講評" data-title="素養情境綜合題評分規準（二）：四大向度與微調／調整標註">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">試題講評｜情境綜合題（2/3）</span></div>
+          <h2 class="slide-title">情境題第 2 小題高分檢核：四向度精準歸位與標註</h2>
+        </div>
+        <span class="page-ref">佔 30%（子題 2）</span>
+      </div>
+      <div class="slide-body">
+        <table class="styled-table">
+          <thead>
+            <tr>
+              <th style="width:18%;">向度</th>
+              <th style="width:22%;">微調／調整判定</th>
+              <th>閱卷檢核重點</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>學習內容</strong></td>
+              <td>多屬<strong>課程調整</strong></td>
+              <td>減量抄寫、重點心智圖、分解生難字詞（不應把座位寫在這裡）。</td>
+            </tr>
+            <tr>
+              <td><strong>學習歷程</strong></td>
+              <td>多屬<strong>課程微調</strong></td>
+              <td>挖空筆記講義、閱讀尺、螢光筆標記、TTS 語音朗讀輔助輸入。</td>
+            </tr>
+            <tr>
+              <td><strong>學習環境</strong></td>
+              <td>屬<strong>課程微調</strong></td>
+              <td>優先座位、遠離門窗干擾、段考獨立或少人考場。</td>
+            </tr>
+            <tr>
+              <td><strong>學習評量</strong></td>
+              <td>報讀延時屬<strong>微調</strong>；改難度屬<strong>調整</strong></td>
+              <td>語音報讀、放大字體、延長時間、善用優勢改採口述／錄音替代大量手寫。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="slide-notes">
+        提醒同學回想自己剛剛有沒有確實把每個向度標上「微調」或「調整」，以及是否發揮了個案的「口語優勢」。
+      </div>
+    </section>
+
+    <!-- P.15 情境綜合題講評（三） -->
+    <section class="slide" data-section="試題講評" data-title="素養情境綜合題評分規準（三）：三層次與普特三階段分工">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">試題講評｜情境綜合題（3/3）</span></div>
+          <h2 class="slide-title">情境題第 3 小題高分檢核：課前、課中、課後普特協作</h2>
+        </div>
+        <span class="page-ref">佔 30%（子題 3）</span>
+      </div>
+      <div class="slide-body">
+        <div class="cols-3">
+          <div class="panel-ruled">
+            <h3>課前／IEP 會前</h3>
+            <p style="font-size:0.9rem; color:var(--ink-secondary); margin-top:4px;">普師提供課程進度與班級觀察（優勢與痛點）；特師彙整評量資料，共同確認抽離／外加策略與寫入 IEP 之微調項目。</p>
+          </div>
+          <div class="panel-ruled">
+            <h3>課中／三層次執行</h3>
+            <p style="font-size:0.9rem; color:var(--ink-secondary); margin-top:4px;">普師落實第一層次差異化核心教學與正向班級氛圍；特師執行第二／三層次讀寫與學習策略補救，並協調行政端落實段考服務。</p>
+          </div>
+          <div class="panel-ruled">
+            <h3>課後／成效檢視</h3>
+            <p style="font-size:0.9rem; color:var(--ink-secondary); margin-top:4px;">定期交換小考、段考與學習追蹤成效，期末檢討會議共議修訂下學期調整方案。</p>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        三個階段完整對應 Hoover &amp; Patton 計畫期、執行期、評鑑期，展現真正的跨專業合作。
+      </div>
+    </section>
+
+    <!-- P.16 三大失分警訊檢核 -->
+    <section class="slide" data-section="考後診斷" data-title="考後自我反思：三大常見失分點檢查">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">考後診斷</span></div>
+          <h2 class="slide-title">趁記憶猶新檢核：你避開了這三個常見失分陷阱嗎？</h2>
+        </div>
+        <span class="page-ref">應試復盤</span>
+      </div>
+      <div class="slide-body">
+        <ul class="checklist">
+          <li><label><input type="checkbox"><span><strong>陷阱一：看漏題幹雙重要求</strong>——例如要求「舉例並標明微調或調整」，只寫舉例卻漏了標註。</span></label></li>
+          <li><label><input type="checkbox"><span><strong>陷阱二：向度互相錯置</strong>——把「獨立考場（環境）」寫成「評量」，或把「減量課文（內容）」寫成「歷程」。</span></label></li>
+          <li><label><input type="checkbox"><span><strong>陷阱三：只背口號欠落地</strong>——申論題只寫「要尊重個別差異」，沒有給出法條名稱、課本理論或教室具體作法。</span></label></li>
+        </ul>
+      </div>
+      <div class="slide-notes">
+        把這份考後復盤經驗留到第 18 週期末筆試與未來真實的教師資格考，進步幅度會非常顯著。
+      </div>
+    </section>
+
+    <!-- P.17 個人考後補強紀錄 -->
+    <section class="slide" data-section="考後診斷" data-title="課後自主補強清單（Ch.1–4 對應週次）">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">考後自主學習</span></div>
+          <h2 class="slide-title">若特定概念仍覺模糊，可點擊對應週次快速回補</h2>
+        </div>
+        <span class="page-ref">自學回補索引</span>
+      </div>
+      <div class="slide-body">
+        <div class="cols-2">
+          <div class="panel">
+            <h3>模組一法規回補（深靛藍）</h3>
+            <ul class="plain-list" style="margin-top:6px; font-size:0.91rem;">
+              <li>IEP vs. 教案與 CBM 導論 → <a href="week01.html">第 1 週</a></li>
+              <li>美國身障 vs. 特教與修法脈絡 → <a href="week02.html">第 2 週</a></li>
+              <li>Rowley 案、5W 與四支持文件 → <a href="week03.html">第 3 週</a></li>
+              <li>我國 2023 新制、法定五項與重評 → <a href="week04.html">第 4 週</a></li>
+              <li>高教 ISP、台美比較與五大議題 → <a href="week05.html">第 5 週</a></li>
+            </ul>
+          </div>
+          <div class="panel">
+            <h3>模組二課程回補（松柏綠）</h3>
+            <ul class="plain-list" style="margin-top:6px; font-size:0.91rem;">
+              <li>總綱審議、課綱四階段與四個零拒絕 → <a href="week06.html">第 6 週</a></li>
+              <li>微調 vs. 調整、三層次與表 4-7 → <a href="week07.html">第 7 週</a></li>
+              <li>表 4-8 轉換、表 4-9 保密與圖 4-8 → <a href="week08.html">第 8 週</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        鼓勵同學把弱項補齊，因為下半學期「模組三、模組四」全是建立在 Ch.1–4 的基礎之上！
+      </div>
+    </section>
+
+    <!-- P.18 全學期進度過半：從骨架到血肉 -->
+    <section class="slide" data-section="下半學期銜接" data-title="學期進度過半：從「骨架」正式邁向「血肉」">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">學期中點展望</span></div>
+          <h2 class="slide-title">完成上半場「骨架」，下週起親手建構 IEP 的「血肉」</h2>
+        </div>
+        <span class="page-ref">Ch.1–4 → Ch.5–6</span>
+      </div>
+      <div class="slide-body">
+        <div class="cols-2">
+          <div class="panel-ruled" style="border-top-color:var(--c-mod1);">
+            <div style="font-size:0.82rem; font-weight:700; color:var(--c-mod1);">已完成｜上半學期（W1–9）</div>
+            <h3>法規骨架 × 課程橋樑</h3>
+            <p style="font-size:0.92rem; color:var(--ink-secondary); margin-top:6px;">
+              建立依法行事的法制觀念，並以十二年國教與差異化教學打通跨類科教師的共通語言。
+            </p>
+          </div>
+          <div class="panel-ruled" style="border-top-color:var(--c-mod3); background:#F8EFEA; padding:14px 18px;">
+            <div style="font-size:0.82rem; font-weight:700; color:var(--c-mod3);">即將展開｜下半學期（W10–18）</div>
+            <h3 style="color:var(--c-mod3);">實作擬訂 × CBM × 案例檢核 × 模擬會議</h3>
+            <p style="font-size:0.92rem; color:var(--ink-primary); margin-top:6px;">
+              從下週開始，每一週都會動手寫：會議通知單、三大主軸決策、查領綱編學年目標、用兩句式 CBM 寫學期目標，並在期末完成一份完整 IEP 計畫書與模擬會議！
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        讓同學感受到下半學期的「動手做」節奏會更有成就感！
+      </div>
+    </section>
+
+    <!-- P.19 模組三（W10–13）預告 -->
+    <section class="slide" data-section="下半學期銜接" data-title="模組三預告（W10–13・陶土紅）：IEP 擬訂實務與 CBM">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">模組三藍圖（W10–13）</span></div>
+          <h2 class="slide-title">模組三（陶土紅主題）：手把手學會擬訂法定 IEP 內容</h2>
+        </div>
+        <span class="page-ref">Ch.5.1–4（p.159–253）</span>
+      </div>
+      <div class="slide-body">
+        <div class="cols-2">
+          <div class="panel">
+            <h3>W10｜實施流程與會議實務</h3>
+            <p style="font-size:0.9rem; color:var(--ink-secondary);">三階段五步驟、法定與會人員功能、新舊生會議程序、實作撰寫家長友善之 IEP 會議通知單。</p>
+          </div>
+          <div class="panel">
+            <h3>W11｜三大需求主軸與七大考量</h3>
+            <p style="font-size:0.9rem; color:var(--ink-secondary);">課程教學、轉銜服務（TPI-2）、相關專業服務，及七項教學需求優先順序取捨。</p>
+          </div>
+          <div class="panel">
+            <h3>W12｜領綱轉化學年與學期目標</h3>
+            <p style="font-size:0.9rem; color:var(--ink-secondary);">隨堂上網查閱十二年國教領綱學習重點，串聯現況 → 學年目標 → 學期（週）教學目標。</p>
+          </div>
+          <div class="panel" style="border-left:4px solid var(--c-mod3);">
+            <h3>W13｜CBM 兩句式公式 ＋ 隨堂測驗二（5%）</h3>
+            <p style="font-size:0.9rem; color:var(--ink-secondary);">徹底告別「80%／連續三次」，精熟 CBM 兩句式編寫與雙向細目表，並進行實作改寫測驗。</p>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        特別提醒第 12 週會現場查領綱（請帶筆電或手機），第 13 週有第二次隨堂測驗（佔 5%）。
+      </div>
+    </section>
+
+    <!-- P.20 模組四（W14–17）與期末評量預告 -->
+    <section class="slide" data-section="下半學期銜接" data-title="模組四（W14–17・紫褐）與期末評量（W18）預告">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">模組四與期末藍圖</span></div>
+          <h2 class="slide-title">模組四（紫褐主題）與期末實作／筆試里程碑</h2>
+        </div>
+        <span class="page-ref">Ch.5.5–Ch.6（p.254–306）</span>
+      </div>
+      <div class="slide-body">
+        <table class="styled-table">
+          <thead>
+            <tr><th style="width:18%;">週次</th><th style="width:32%;">主題</th><th>核心任務與評量</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>第 14 週</strong></td><td>幼教 IEP 與融合班案例一</td><td>導入幼兒園教保大綱；學會表 6-1 SMART 績效檢核表並檢核案例一。</td></tr>
+            <tr><td><strong>第 15 週</strong></td><td>國中資源班與高職特教班案例</td><td>分組檢核案例二、三；正式拍板期末小組個案選題。</td></tr>
+            <tr><td><strong>第 16 週</strong></td><td>期末 IEP 初稿實作與同儕審查</td><td>各組完成初稿、組間 SMART 互評修訂、確認模擬會議角色。</td></tr>
+            <tr><td><strong>第 17 週</strong></td><td>期末成果發表暨模擬 IEP 會議</td><td><strong>佔學期總成績 25%</strong>（15 分鐘簡報＋模擬會議角色扮演）。</td></tr>
+            <tr><td><strong>第 18 週</strong></td><td>期末筆試（Ch.5–6）暨總結</td><td><strong>佔學期總成績 25%</strong>；繳交 IEP 定稿與個人反思。</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="slide-notes">
+        讓同學提前看到後半學期 50% 重頭戲（實作 25%＋期末筆試 25%）的精準排程，提早分配時間。
+      </div>
+    </section>
+
+    <!-- P.21 期末分組構思起跑提醒 -->
+    <section class="slide" data-section="下半學期銜接" data-title="小組起跑提醒：開始構思期末 IEP 個案方向">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">期末實作暖身</span></div>
+          <h2 class="slide-title">給第 1 週已成軍的小組：下週起邊學邊寫期末 IEP</h2>
+        </div>
+        <span class="page-ref">團隊分工建議</span>
+      </div>
+      <div class="slide-body">
+        <div class="panel-tint">
+          <h3>不用等到第 16 週才趕工——善用每週隨堂累積</h3>
+          <ul class="plain-list" style="margin-top:8px; font-size:0.94rem;">
+            <li><strong>先選教育階段：</strong>依組員主修類科，討論欲聚焦「幼兒園、國小、國中或高中職」之哪一階段個案。</li>
+            <li><strong>善用跨類科優勢：</strong>模擬會議中，普通班師資生可扮演導師／科任教師，特教或輔導師資生扮演特師／主席，並輪流體驗家長或學生視角。</li>
+            <li><strong>週週積累：</strong>第 10 週先練通知單、第 11 週定三大主軸、第 12–13 週寫 CBM 目標，到第 16 週自然水到渠成！</li>
+          </ul>
+        </div>
+      </div>
+      <div class="slide-notes">
+        提醒每週的隨堂任務其實都是期末大作業的拼圖零件，跟著課堂節奏做就能輕鬆拿高分。
+      </div>
+    </section>
+
+    <!-- P.22 考後自我反思三問 -->
+    <section class="slide" data-section="下半學期銜接" data-title="期中學習中繼站：個人自我反思三問">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">學習反思</span></div>
+          <h2 class="slide-title">期中學習中繼站：問自己三個問題</h2>
+        </div>
+        <span class="page-ref">個人反思</span>
+      </div>
+      <div class="slide-body">
+        <div class="cols-3">
+          <div class="panel-ruled">
+            <h3>1. 觀念轉變</h3>
+            <p style="font-size:0.92rem; color:var(--ink-secondary); margin-top:6px;">經過前八週，我對「特教生」與「IEP」最大的迷思破除是什麼？</p>
+          </div>
+          <div class="panel-ruled">
+            <h3>2. 角色定位</h3>
+            <p style="font-size:0.92rem; color:var(--ink-secondary); margin-top:6px;">以我未來要任教的教育階段與科目，我在 IEP 團隊裡最能貢獻什麼專業？</p>
+          </div>
+          <div class="panel-ruled">
+            <h3>3. 下半場目標</h3>
+            <p style="font-size:0.92rem; color:var(--ink-secondary); margin-top:6px;">下半學期的實作與模擬會議，我希望自己突破哪一項實務技能（寫目標／主持溝通／家長同理）？</p>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        這三個問題也會銜接到第 18 週繳交的期末個人反思，建議同學趁考完記下三行心得。
+      </div>
+    </section>
+
+    <!-- P.23 下週（第 10 週）預習提醒 -->
+    <section class="slide" data-section="下半學期銜接" data-title="第 10 週預習範圍與課前思考">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">下週預告｜模組三起跑</span></div>
+          <h2 class="slide-title">第 10 週預習提醒：開啟第五章實作篇</h2>
+        </div>
+        <span class="page-ref">W9 → W10</span>
+      </div>
+      <div class="slide-body">
+        <div class="panel-tint">
+          <h3>下週（第 10 週）預習重點</h3>
+          <ul class="plain-list" style="margin-top:8px; font-size:0.94rem;">
+            <li><strong>閱讀範圍：</strong>林素貞（2025）第五章第 1 節（p.159–180）暨附錄一、附錄二——IEP 實施流程、五步驟、會議程序與法定與會人員功能。</li>
+            <li><strong>課前思考：</strong>為什麼圖 5-1 的「步驟四（實施教學與服務）」不屬於 IEP 計畫歷程？一場 IEP 會議開完後，為什麼不需要寫逐字稿紀錄？</li>
+            <li><strong>隨堂活動預告：</strong>實作撰寫「合規且家長友善之 IEP 會議通知單」。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="slide-notes">
+        期中考辛苦了！今晚好好休息，下週我們換上「陶土紅」模組三，正式動手操作 IEP！
+      </div>
+    </section>
+
+    <!-- P.24 跨週導覽 -->
+    <section class="slide" data-section="下半學期銜接" data-title="第 9 週跨週導覽與講義列印">
+      <div class="slide-header">
+        <div>
+          <div class="slide-meta-line"><span class="meta-sec">導覽</span></div>
+          <h2 class="slide-title">期中評量完結：前往模組三或返回課程總覽</h2>
+        </div>
+        <span class="page-ref">W9 結束</span>
+      </div>
+      <div class="slide-body">
+        <div class="panel">
+          <h3>快捷導覽</h3>
+          <p style="font-size:0.93rem; color:var(--ink-secondary); margin-top:6px;">
+            您可以點擊下方按鈕回顧第 8 週期中總複習、返回 18 週課程總覽，或直接預習第 10 週模組三課程。
+          </p>
+          <div style="margin-top:16px; display:flex; flex-wrap:wrap; gap:10px;">
+            <a href="week08.html" class="btn-subtle">← 上一週（第 8 週）</a>
+            <a href="index.html" class="btn-subtle">課程總覽</a>
+            <a href="week10.html" class="btn-primary">前往第 10 週（模組三）→</a>
+            <button type="button" class="btn-subtle" onclick="document.getElementById('btnPrint').click()">列印本週講評要點</button>
+          </div>
+        </div>
+      </div>
+      <div class="slide-notes">
+        下課提醒：下週起進入實作導向的模組三，請準時出席並與組員開始討論期末個案方向。
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="deck-footer">
+    <button type="button" id="btnPrev" class="nav-btn">← 上一頁</button>
+    <div class="slide-counter">
+      <span id="slideSectionName" class="sec-name">考前準備</span>
+      <span id="slideCounter">1 / 24</span>
+    </div>
+    <button type="button" id="btnNext" class="nav-btn">下一頁 →</button>
+  </footer>
+
+  <aside id="notesDrawer" class="notes-drawer" aria-label="補充說明與授課備忘">
+    <div class="notes-header">
+      <span>補充說明與授課備忘（按 N 鍵可快速開關）</span>
+      <button type="button" id="btnNotesClose" class="notes-close">關閉</button>
+    </div>
+    <div id="notesBody" class="notes-body"></div>
+  </aside>
+
+  <aside id="floatingTimer" class="floating-timer" aria-label="倒數計時器">
+    <div class="ft-head">
+      <span>課堂倒數計時</span>
+      <button type="button" id="btnTimerClose" class="tool-btn" style="padding:1px 7px;">關閉</button>
+    </div>
+    <div id="ftDisplay" class="ft-time">05:00</div>
+    <div class="ft-presets">
+      <button type="button" data-ft-sec="180">3 分</button>
+      <button type="button" data-ft-sec="300">5 分</button>
+      <button type="button" data-ft-sec="600">10 分</button>
+      <button type="button" data-ft-sec="900">15 分</button>
+      <button type="button" data-ft-sec="1800">30 分</button>
+    </div>
+    <div class="ft-actions">
+      <button type="button" id="ftStart" class="btn-primary">開始</button>
+      <button type="button" id="ftReset" class="btn-subtle">重設</button>
+    </div>
+  </aside>
+
+  <div id="overviewModal" class="overview-modal" role="dialog" aria-modal="true" aria-label="頁碼總覽">
+    <div class="overview-panel">
+      <div class="overview-head">
+        <h3>第 9 週投影片頁碼總覽（共 24 頁）</h3>
+        <button type="button" id="btnOverviewClose" class="tool-btn">關閉 ESC</button>
+      </div>
+      <div id="overviewGrid" class="overview-grid"></div>
+    </div>
+  </div>
+
+  <script src="assets/course-config.js"></script>
+  <script src="assets/slides.js"></script>
+</body>
+</html>
